@@ -172,9 +172,12 @@
     /* v31: CEO aina – melnās joslas, HUD paslēpts */
     .letterbox { position: fixed; left: 0; right: 0; height: 0; background: #000; z-index: 30; pointer-events: none; transition: none; }
     .letterbox.top { top: 0; } .letterbox.bottom { bottom: 0; }
+    /* v33: pārejas kartīte „A few moments later…” (src/game/cutscene.js) */
+    .timeCard { position: fixed; inset: 0; background: #000; color: #f4f1e8; z-index: 31; display: flex; align-items: center; justify-content: center; font: italic 600 clamp(22px, 4vw, 40px) Georgia, "Times New Roman", serif; letter-spacing: 0.02em; pointer-events: none; }
+    .timeCard.hidden { display: none; }
     body.cutscene #quest, body.cutscene #prompt, body.cutscene #mapbox, body.cutscene #topbar, body.cutscene #help, body.cutscene #status, body.cutscene #holdbar, body.cutscene #flash, body.cutscene #crosshair, body.cutscene #touchUi { display: none !important; }
     /* v31: skārienvadība (src/game/touchControls.js) – kompakts HUD, lai angārs paliek redzams */
-    body.touch { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    body.touch { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; } /* v32: none → manipulation, lai paneļi ritinās (kanvai un kursorsvirai – none) */
     body.touch #help, body.touch #status, body.touch #topbar, body.touch kbd, body.touch #crosshair { display: none !important; }
     body.touch #quest { top: max(8px, env(safe-area-inset-top)); left: max(8px, env(safe-area-inset-left)); max-width: min(56vw, 300px); padding: 6px 9px; font-size: 12px; line-height: 1.3; max-height: 34vh; overflow: hidden; }
     body.touch #inventory { font-size: 11px; }
@@ -204,6 +207,48 @@
     #touchUi .tc-sheet { position: absolute; left: max(8px, env(safe-area-inset-left)); bottom: calc(max(8px, env(safe-area-inset-bottom)) + 52px); display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 10px; background: rgba(20, 24, 28, 0.94); pointer-events: auto; }
     #touchUi .tc-item { min-width: 150px; padding: 10px 12px; border: 0; border-radius: 8px; background: #2c3640; color: #eef2f5; font: 600 14px system-ui, sans-serif; text-align: left; }
     #touchUi.cut { display: none; }
+    /* v32: mobilā saskarne – ritināšana tikai paneļos, ekrāna izgriezumi (safe-area), mazi ekrāni, vertikālā orientācija */
+    html, body { overscroll-behavior: none; }
+    body.touch #questPanel, body.touch #settings, body.touch #dialog, #startMenu .sm-panel, #touchUi .tc-sheet { touch-action: pan-y; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+    #touchUi .tc-run.on { background: #ffd400; }
+    #touchUi.riding .tc-main { min-width: 92px; height: 64px; }
+    #touchUi .tc-sheet { display: grid; grid-template-columns: 1fr 1fr; max-height: calc(100vh - 90px); overflow-y: auto; }
+    #touchUi .tc-item { min-width: 0; min-height: 42px; }
+    #touchUi .tc-rotate { display: none; }
+    @media (orientation: portrait) {
+      body.touch #touchUi .tc-rotate:not(.dismissed) { display: block; position: absolute; left: 50%; top: 38%; transform: translateX(-50%); max-width: 78vw; padding: 10px 14px; border: 0; border-radius: 10px; background: rgba(20, 24, 28, 0.88); color: #ffd400; font: 600 14px system-ui, sans-serif; pointer-events: auto; }
+      body.touch #touchUi .tc-zone { width: 50vw; height: 46vh; }
+      body.touch #quest { max-width: min(60vw, 300px); }
+    }
+    body.touch #dialog { top: max(8px, env(safe-area-inset-top)); bottom: auto; width: min(560px, calc(100vw - 2 * max(10px, env(safe-area-inset-left), env(safe-area-inset-right)))); max-height: 58vh; z-index: 10; }
+    body.touch.dlg #quest, body.touch.dlg #prompt, body.touch.dlg #mapbox, body.touch.dlg #flash { display: none !important; }
+    body.touch #minimap.big { max-width: calc(100vw - 16px - env(safe-area-inset-left) - env(safe-area-inset-right)); object-fit: contain; }
+    body.touch #flash { top: calc(max(8px, env(safe-area-inset-top)) + 46px); }
+    body.touch #settings { box-sizing: border-box; top: max(8px, env(safe-area-inset-top)); right: max(8px, env(safe-area-inset-right)); width: min(300px, calc(100vw - 16px)); max-height: calc(100vh - 16px - env(safe-area-inset-top)); z-index: 14; }
+    body.touch #settings select, body.touch #settings input[type=range] { min-height: 36px; }
+    body.touch #settings button { padding: 10px 14px; margin-top: 6px; }
+    body.touch #questPanel { z-index: 15; }
+    @media (max-width: 700px), (max-height: 520px) {
+      #questPanel { padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); }
+      #questPanel .qp-card { padding: 0 12px 12px; font-size: 14px; }
+      #questPanel .qp-top { position: sticky; top: 0; z-index: 1; padding: 10px 0 6px; background: rgba(22, 27, 33, 0.98); }
+      #questPanel h2 { font-size: 18px; }
+      #questPanel h3 { font-size: 15px; }
+      #questPanel .qp-close { padding: 10px 16px; }
+      #questPanel .qp-tab { padding: 10px 12px; }
+      #questPanel .qp-steps { font-size: 13px; }
+    }
+    @media (max-height: 520px) {
+      #startMenu .sm-panel { width: min(420px, 100%); padding: max(10px, env(safe-area-inset-top)) 16px max(10px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); gap: 7px; }
+      #startMenu h1 { font-size: 28px; }
+      #startMenu .sm-sub { margin: 0; }
+      #startMenu .sm-btn { padding: 9px 12px; }
+      #startMenu .sm-btn .sm-desc, #startMenu .sm-hint { display: none; }
+      #startMenu .sm-note { min-height: 0; }
+      #startMenu .sm-settings { margin-top: 2px; padding: 8px 10px; gap: 6px 10px; }
+      #loader { padding-bottom: max(5vh, env(safe-area-inset-bottom)); }
+    }
+    @media (max-width: 640px) { #startMenu .sm-panel { padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); } #startMenu .sm-btn, #startMenu select { min-height: 44px; } }
     #report { position: fixed; top: 56px; right: 12px; bottom: 12px; width: min(720px, 60vw); overflow: auto; margin: 0; padding: 12px; background: rgba(15, 18, 22, 0.93); color: #ddd; font: 12px/1.45 monospace; white-space: pre-wrap; border-radius: 8px; z-index: 5; cursor: pointer; }
   </style>
 
@@ -215,8 +260,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-D1Z3uFuS.js"></script>
-  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/runtime-DgpFDzos.js">
+  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-B8HH6GPR.js"></script>
+  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/runtime-B0X9ysnX.js">
 </head>
 <body>
   <!-- v28: ielādes ekrāns (progress – src/boot/boot.js, runtime.js) -->
@@ -252,7 +297,7 @@
         <label for="smVolume" data-i18n="ui.settings.sound"></label>
         <div class="sm-sound"><input id="smVolume" type="range" min="0" max="100" step="5" /><span id="smVolumeVal"></span><label class="sm-mute"><input id="smMute" type="checkbox" /> <span data-i18n="ui.settings.mute"></span></label></div>
         <label for="smGraphics" data-i18n="ui.settings.graphics"></label>
-        <select id="smGraphics"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option></select>
+        <select id="smGraphics"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="phone" data-i18n="ui.settings.graphics.phone"></option></select>
         <p class="sm-hint" data-i18n="ui.settings.graphics.hint"></p>
       </div>
     </div>
@@ -297,7 +342,7 @@
     <input id="volSelect" type="range" min="0" max="100" step="5" />
     <label class="row"><input id="muteSelect" type="checkbox" /> <span data-i18n="ui.settings.mute"></span></label>
     <label for="gfxSelect" class="row" data-i18n="ui.settings.graphics"></label>
-    <select id="gfxSelect"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option></select>
+    <select id="gfxSelect"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="phone" data-i18n="ui.settings.graphics.phone"></option></select>
     <p class="note" data-i18n="ui.settings.graphics.hint"></p>
     <p class="note" data-i18n="ui.settings.saved"></p>
     <p class="note" id="profileNote"></p>
