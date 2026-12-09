@@ -54,6 +54,24 @@
     #dialog button:hover { background: #33414f; border-color: #f5c518; }
     #inventory { margin-top: 6px; color: #9fd3ff; font-size: 13px; }
     #settings .danger { background: #8e2b2b; margin-left: 6px; }
+    /* v35: Developer Mode – kvestu vadība un God Mode (ar peli un skārienu; panelis ritinās) */
+    #settings { max-height: calc(100vh - 68px); max-width: calc(100vw - 24px); box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; }
+    #settings.dev { width: 360px; }
+    #devPanel h3 { margin: 14px 0 6px; font-size: 14px; color: #ffd400; letter-spacing: 0.02em; }
+    #devPanel .dev-sub { margin: 10px 0 2px; color: #9fb0bf; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; }
+    #devPanel .dev-q { padding: 7px 0; border-top: 1px solid #3a434c; }
+    #devPanel .dev-q .dq-t { font-weight: 600; line-height: 1.25; }
+    #devPanel .dev-q .dq-s { color: #9aa6b2; font-size: 12px; margin: 2px 0 5px; }
+    #devPanel .dev-q .dq-s.completed { color: #7fd17f; }
+    #devPanel .dev-q .dq-s.active { color: #ffd400; }
+    #devPanel .dq-b { display: flex; gap: 6px; flex-wrap: wrap; }
+    #devPanel button { min-height: 36px; padding: 6px 10px; font-size: 13px; touch-action: manipulation; }
+    #devPanel button:disabled { opacity: 0.45; cursor: default; }
+    #devPanel .dq-done { background: #2f6b3a; }
+    #devPanel .dq-reset { background: #6b4a2f; }
+    #devTeleports { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    #devTeleports button { background: #2f4f6b; }
+    #devPanel .note { margin: 6px 0; }
     #dims { position: fixed; inset: 0; pointer-events: none; z-index: 4; }
     body.topview #quest, body.topview #help, body.topview #status, body.topview #prompt, body.topview #holdbar, body.topview #mapbox, body.topview #flash { display: none !important; }
     #overlay .layoutinfo { margin: 10px 0 0; color: #9aa6b2; font-size: 12px; }
@@ -175,6 +193,14 @@
     /* v33: pārejas kartīte „A few moments later…” (src/game/cutscene.js) */
     .timeCard { position: fixed; inset: 0; background: #000; color: #f4f1e8; z-index: 31; display: flex; align-items: center; justify-content: center; font: italic 600 clamp(22px, 4vw, 40px) Georgia, "Times New Roman", serif; letter-spacing: 0.02em; pointer-events: none; }
     .timeCard.hidden { display: none; }
+    /* v36: nodaļas sākuma aina – numurs un nosaukums virs kameras pārbrauciena */
+    .chapterCard { position: fixed; left: 0; right: 0; top: 34%; z-index: 32; text-align: center; color: #f4f1e8; pointer-events: none; text-shadow: 0 2px 12px rgba(0,0,0,0.85); opacity: 1; transition: opacity 0.9s ease; animation: ccIn 0.9s ease; }
+    .chapterCard.hidden { display: none; }
+    .chapterCard.out { opacity: 0; }
+    .chapterCard .cc-num { font: 600 clamp(14px, 2.2vw, 22px) system-ui, sans-serif; letter-spacing: 0.32em; text-transform: uppercase; color: #f5c518; }
+    .chapterCard .cc-title { margin-top: 0.35em; font: italic 700 clamp(26px, 5vw, 56px) Georgia, "Times New Roman", serif; }
+    @keyframes ccIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    #quest .chapter { font-size: 0.82em; color: #f5c518; letter-spacing: 0.04em; margin-bottom: 2px; }
     body.cutscene #quest, body.cutscene #prompt, body.cutscene #mapbox, body.cutscene #topbar, body.cutscene #help, body.cutscene #status, body.cutscene #holdbar, body.cutscene #flash, body.cutscene #crosshair, body.cutscene #touchUi { display: none !important; }
     /* v31: skārienvadība (src/game/touchControls.js) – kompakts HUD, lai angārs paliek redzams */
     body.touch { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; } /* v32: none → manipulation, lai paneļi ritinās (kanvai un kursorsvirai – none) */
@@ -250,6 +276,64 @@
     }
     @media (max-width: 640px) { #startMenu .sm-panel { padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); } #startMenu .sm-btn, #startMenu select { min-height: 44px; } }
     #report { position: fixed; top: 56px; right: 12px; bottom: 12px; width: min(720px, 60vw); overflow: auto; margin: 0; padding: 12px; background: rgba(15, 18, 22, 0.93); color: #ddd; font: 12px/1.45 monospace; white-space: pre-wrap; border-radius: 8px; z-index: 5; cursor: pointer; }
+    /* v36-ui: kinoainu subtitri – tieši virs apakšējās melnās joslas (12vh), centrēti, garas rindas aplaužas, drošās malas */
+    #subtitles { position: fixed; left: 0; right: 0; bottom: calc(12vh + 10px); z-index: 32; box-sizing: border-box; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
+    #subtitles.hidden { display: none; }
+    #subtitles .sub-line { margin: 0; max-width: min(900px, 100%); box-sizing: border-box; padding: 3px 10px; border-radius: 4px; background: rgba(0, 0, 0, 0.55); color: #fff; text-align: center; font: 600 clamp(14px, 2.4vw, 22px) / 1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #000, 0 0 4px #000; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
+    #subtitles .sub-line b { color: #ffd400; font-weight: 700; }
+    body.cutscene #bubbles { display: none !important; }
+    /* dialoga logs ainas laikā – subtitru stilā virs apakšējās joslas; atbilžu pogas paliek (arī skārienā) */
+    body.cutscene #dialog, body.touch.cutscene #dialog { top: auto; bottom: calc(12vh + 8px); left: 50%; transform: translateX(-50%); width: calc(100vw - 2 * max(16px, env(safe-area-inset-left), env(safe-area-inset-right))); max-width: 900px; max-height: calc(76vh - 16px); overflow-y: auto; box-sizing: border-box; z-index: 32; background: rgba(0, 0, 0, 0.6); border: 0; border-radius: 6px; padding: 6px 12px; text-align: center; overflow-wrap: anywhere; }
+    body.cutscene #dialog .who { display: inline; color: #ffd400; margin: 0; }
+    body.cutscene #dialog .who::after { content: ": "; }
+    body.cutscene #dialog .line { display: inline; font: 600 clamp(14px, 2.4vw, 22px) / 1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #000; }
+    body.cutscene #dialog .hint { text-align: center; margin-top: 2px; }
+    body.cutscene #dialog button { text-align: center; min-height: 44px; }
+    @media (max-height: 420px) {
+      #subtitles { bottom: calc(12vh + 4px); }
+      #subtitles .sub-line, body.cutscene #dialog .line { font-size: 14px; line-height: 1.3; }
+    }
+    /* v36-ui: žurnāls – nodaļas, aktuālais solis, minikvestu atzīme, sasniegumi un diplomi */
+    #questPanel .qp-tabs { flex-wrap: wrap; row-gap: 0; }
+    @media (max-width: 420px) { #questPanel .qp-tab { padding: 7px 8px; font-size: 13px; } }
+    #questPanel .qp-chapter { margin: 0 0 14px; }
+    #questPanel .qp-ch-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 4px 0 6px; border-bottom: 1px solid #3b4856; }
+    #questPanel .qp-ch-title { margin: 0 0 4px; font-size: 16px; color: #fff; }
+    #questPanel .qp-ch-n { color: #ff8c1a; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; margin-right: 6px; }
+    #questPanel .qp-ch-pct { color: #b5c0ca; font-size: 13px; font-variant-numeric: tabular-nums; }
+    #questPanel .qp-ch-soon { margin: 0; color: #8b97a3; font-style: italic; font-size: 14px; }
+    #questPanel .qp-quest h4.qp-title { margin: 0; font-size: 15px; }
+    #questPanel .qp-cur { margin: 4px 0 0; font-size: 14px; color: #c2ccd5; overflow-wrap: anywhere; }
+    #questPanel .qp-cur.current { color: #ffe680; }
+    #questPanel .qp-cur.done { color: #8fd9a0; font-weight: 700; }
+    #questPanel .qp-cur-l { font-weight: 700; }
+    #questPanel .qp-mini.done { border-left-color: #5fcf7a; }
+    #questPanel .qp-done { font-size: 13px; font-weight: 700; color: #1b1b1b; background: #5fcf7a; border-radius: 10px; padding: 2px 9px; white-space: nowrap; }
+    #questPanel .qp-ach { border-radius: 8px; background: #1c232b; border-left: 5px solid #5d6d7e; }
+    #questPanel .qp-ach.locked { padding: 10px 12px; opacity: 0.85; }
+    #questPanel .qp-ach.got { border-left-color: #d4af37; }
+    #questPanel .qp-ach-btn { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; background: transparent; color: inherit; border: 0; text-align: left; cursor: pointer; font: inherit; min-height: 44px; }
+    #questPanel .qp-ach-btn:hover, #questPanel .qp-ach-btn:focus-visible { background: #26303b; outline: 2px solid #d4af37; border-radius: 0 8px 8px 0; }
+    #questPanel .qp-ach-row { display: flex; align-items: center; gap: 10px; }
+    #questPanel .qp-ach-ic { font-size: 24px; width: 32px; text-align: center; flex: none; }
+    #questPanel .qp-ach-tx { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+    #questPanel .qp-ach-t { font-weight: 700; color: #fff; }
+    #questPanel .qp-ach-d { font-size: 13px; color: #b5c0ca; }
+    #questPanel .qp-ach-go { flex: none; font-size: 13px; color: #ffd400; white-space: nowrap; }
+    #questPanel .qp-new { font-size: 11px; font-weight: 700; color: #1b1b1b; background: #ffd400; border-radius: 8px; padding: 0 6px; }
+    #questPanel .qp-diploma { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    #questPanel .dip-frame { position: relative; width: 100%; max-width: 560px; box-sizing: border-box; padding: 26px 22px 22px; background: #fbf5e3; color: #2b2112; border: 3px double #8a6a1f; outline: 6px solid #fbf5e3; box-shadow: 0 0 0 9px #8a6a1f, 0 8px 28px rgba(0, 0, 0, 0.5); text-align: center; font-family: Georgia, "Times New Roman", serif; margin: 12px 0; overflow-wrap: anywhere; }
+    #questPanel .dip-org { margin: 0 50px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #8a6a1f; }
+    #questPanel .dip-kind { margin: 10px 0 0; font-style: italic; font-size: 15px; }
+    #questPanel .dip-who { margin: 4px 0; font-size: 24px; font-weight: 700; border-bottom: 1px solid #b89b52; display: inline-block; padding: 0 18px 2px; }
+    #questPanel .dip-has { margin: 4px 0 0; font-style: italic; font-size: 15px; }
+    #questPanel .dip-title { margin: 8px 0; font-size: clamp(20px, 4.5vw, 28px); color: #6b1d2a; }
+    #questPanel .dip-text { margin: 6px 0 14px; font-size: 15px; line-height: 1.45; }
+    #questPanel .dip-foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; font-style: italic; border-top: 1px solid #b89b52; padding-top: 8px; }
+    #questPanel .dip-seal { position: absolute; right: 12px; top: 10px; width: 46px; height: 46px; border-radius: 50%; background: #b8342c; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: 0 0 0 3px #e2a39a inset; transform: rotate(-12deg); }
+    #questPanel .dip-back { padding: 8px 16px; min-height: 44px; background: #26303b; color: #fff; border: 1px solid #3b4856; border-radius: 6px; cursor: pointer; font: 600 14px system-ui, sans-serif; }
+    #statsNote[data-state="unconfigured"] { color: #ffb366; }
+    #statsNote[data-state="firestore"], #statsNote[data-state="local"] { color: #7fd17f; }
   </style>
 
   <script type="importmap">
@@ -260,8 +344,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-Bgpxjmkm.js"></script>
-  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/runtime-B0X9ysnX.js">
+  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-Bvt8DohR.js"></script>
+  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/runtime-Bb5WToDx.js">
 </head>
 <body>
   <!-- v28: ielādes ekrāns (progress – src/boot/boot.js, runtime.js) -->
@@ -321,6 +405,7 @@
   <div id="quest"></div>
   <div id="bubbles"></div>
   <div id="dialog" class="hidden"></div>
+  <div id="subtitles" class="hidden" aria-live="polite"></div>
   <div id="prompt" class="hidden"></div>
   <div id="flash" class="hidden"></div>
   <div id="raceBig" class="hidden" aria-live="assertive"></div>
@@ -344,6 +429,18 @@
     <label for="gfxSelect" class="row" data-i18n="ui.settings.graphics"></label>
     <select id="gfxSelect"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="phone" data-i18n="ui.settings.graphics.phone"></option></select>
     <p class="note" data-i18n="ui.settings.graphics.hint"></p>
+    <label class="row"><input id="statsSelect" type="checkbox" /> <span data-i18n="ui.settings.shareStats"></span></label>
+    <p class="note" data-i18n="ui.settings.stats.what"></p>
+    <p class="note" id="statsNote" aria-live="polite"></p>
+    <label class="row"><input id="devModeSelect" type="checkbox" /> <span data-i18n="ui.settings.devMode"></span></label>
+    <div id="devPanel" class="hidden">
+      <h3 data-i18n="dev.quests.title"></h3>
+      <p class="note" data-i18n="dev.quests.hint"></p>
+      <div id="devQuests"></div>
+      <h3 data-i18n="dev.god.title"></h3>
+      <p class="note" data-i18n="dev.god.hint"></p>
+      <div id="devTeleports"></div>
+    </div>
     <p class="note" data-i18n="ui.settings.saved"></p>
     <p class="note" id="profileNote"></p>
     <p class="note" data-i18n="ui.settings.progress"></p>
@@ -355,6 +452,6 @@
     <canvas id="minimap"></canvas>
   </div>
   <canvas id="dims" class="hidden"></canvas>
-  <pre id="report" class="hidden"></pre>
+  <pre id="report" class="hidden"></pre>
 </body>
 </html>
