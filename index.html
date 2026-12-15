@@ -72,6 +72,12 @@
     #devTeleports { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
     #devTeleports button { background: #2f4f6b; }
     #devPanel .note { margin: 6px 0; }
+    .audio-slider { display: grid; grid-template-columns: minmax(6em, 1fr) minmax(6em, 1fr); gap: 12px; align-items: center; }
+    .audio-slider input { width: 100%; }
+    /* izlaidums: kanālu slīdņi aizņem visu iestatījumu režģa rindu; izvēlnes elementi nesaspiežas (citādi teksti pārklājas zemā ekrānā) */
+    #smAudioChannels { grid-column: 1 / -1; display: grid; gap: 6px; }
+    #startMenu .sm-panel > * { flex-shrink: 0; }
+    #devRenderStats { display: block; font-variant-numeric: tabular-nums; white-space: pre-wrap; }
     #dims { position: fixed; inset: 0; pointer-events: none; z-index: 4; }
     body.topview #quest, body.topview #help, body.topview #status, body.topview #prompt, body.topview #holdbar, body.topview #mapbox, body.topview #flash { display: none !important; }
     #overlay .layoutinfo { margin: 10px 0 0; color: #9aa6b2; font-size: 12px; }
@@ -190,6 +196,7 @@
     /* v31: CEO aina – melnās joslas, HUD paslēpts */
     .letterbox { position: fixed; left: 0; right: 0; height: 0; background: #000; z-index: 30; pointer-events: none; transition: none; }
     .letterbox.top { top: 0; } .letterbox.bottom { bottom: 0; }
+    .career-caption { position: fixed; z-index: 31; left: 50%; bottom: 4vh; transform: translateX(-50%); width: min(680px, 88vw); color: #fff; text-align: center; font-size: clamp(14px, 2vw, 21px); pointer-events: none; }
     /* v33: pārejas kartīte „A few moments later…” (src/game/cutscene.js) */
     .timeCard { position: fixed; inset: 0; background: #000; color: #f4f1e8; z-index: 31; display: flex; align-items: center; justify-content: center; font: italic 600 clamp(22px, 4vw, 40px) Georgia, "Times New Roman", serif; letter-spacing: 0.02em; pointer-events: none; }
     .timeCard.hidden { display: none; }
@@ -278,7 +285,7 @@
     #report { position: fixed; top: 56px; right: 12px; bottom: 12px; width: min(720px, 60vw); overflow: auto; margin: 0; padding: 12px; background: rgba(15, 18, 22, 0.93); color: #ddd; font: 12px/1.45 monospace; white-space: pre-wrap; border-radius: 8px; z-index: 5; cursor: pointer; }
     /* v36-ui: kinoainu subtitri – tieši virs apakšējās melnās joslas (12vh), centrēti, garas rindas aplaužas, drošās malas */
     #subtitles { position: fixed; left: 0; right: 0; bottom: calc(12vh + 10px); z-index: 32; box-sizing: border-box; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
-    #subtitles.hidden { display: none; }
+    #subtitles.hidden, body.career-scene #subtitles { display: none; }
     #subtitles .sub-line { margin: 0; max-width: min(900px, 100%); box-sizing: border-box; padding: 3px 10px; border-radius: 4px; background: rgba(0, 0, 0, 0.55); color: #fff; text-align: center; font: 600 clamp(14px, 2.4vw, 22px) / 1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #000, 0 0 4px #000; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
     #subtitles .sub-line b { color: #ffd400; font-weight: 700; }
     body.cutscene #bubbles { display: none !important; }
@@ -344,8 +351,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-DfaqFIka.js"></script>
-  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/runtime-CVumerwl.js">
+  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-BBs3lc86.js"></script>
+  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/i18n-DzV0AyRp.js">
 </head>
 <body>
   <!-- v28: ielādes ekrāns (progress – src/boot/boot.js, runtime.js) -->
@@ -380,8 +387,9 @@
         <select id="smLang"></select>
         <label for="smVolume" data-i18n="ui.settings.sound"></label>
         <div class="sm-sound"><input id="smVolume" type="range" min="0" max="100" step="5" /><span id="smVolumeVal"></span><label class="sm-mute"><input id="smMute" type="checkbox" /> <span data-i18n="ui.settings.mute"></span></label></div>
+        <div id="smAudioChannels"></div>
         <label for="smGraphics" data-i18n="ui.settings.graphics"></label>
-        <select id="smGraphics"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="phone" data-i18n="ui.settings.graphics.phone"></option></select>
+        <select id="smGraphics"><option value="auto" data-i18n="ui.settings.graphics.auto"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="medium" data-i18n="ui.settings.graphics.medium"></option><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="ultra" data-i18n="ui.settings.graphics.ultra"></option></select>
         <p class="sm-hint" data-i18n="ui.settings.graphics.hint"></p>
       </div>
     </div>
@@ -426,14 +434,17 @@
     <label for="volSelect" class="row" data-i18n="ui.settings.sound"></label>
     <input id="volSelect" type="range" min="0" max="100" step="5" />
     <label class="row"><input id="muteSelect" type="checkbox" /> <span data-i18n="ui.settings.mute"></span></label>
+    <div id="audioChannels"></div>
     <label for="gfxSelect" class="row" data-i18n="ui.settings.graphics"></label>
-    <select id="gfxSelect"><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="balanced" data-i18n="ui.settings.graphics.balanced"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="phone" data-i18n="ui.settings.graphics.phone"></option></select>
+    <select id="gfxSelect"><option value="auto" data-i18n="ui.settings.graphics.auto"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="medium" data-i18n="ui.settings.graphics.medium"></option><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="ultra" data-i18n="ui.settings.graphics.ultra"></option></select>
     <p class="note" data-i18n="ui.settings.graphics.hint"></p>
     <label class="row"><input id="statsSelect" type="checkbox" /> <span data-i18n="ui.settings.shareStats"></span></label>
     <p class="note" data-i18n="ui.settings.stats.what"></p>
     <p class="note" id="statsNote" aria-live="polite"></p>
     <label class="row"><input id="devModeSelect" type="checkbox" /> <span data-i18n="ui.settings.devMode"></span></label>
     <div id="devPanel" class="hidden">
+      <h3 data-i18n="dev.render.title"></h3>
+      <output id="devRenderStats"></output>
       <h3 data-i18n="dev.quests.title"></h3>
       <p class="note" data-i18n="dev.quests.hint"></p>
       <div id="devQuests"></div>
@@ -452,6 +463,6 @@
     <canvas id="minimap"></canvas>
   </div>
   <canvas id="dims" class="hidden"></canvas>
-  <pre id="report" class="hidden"></pre>
+  <pre id="report" class="hidden"></pre>
 </body>
 </html>
