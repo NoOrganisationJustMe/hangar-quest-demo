@@ -45,13 +45,22 @@
     #holdbar { position: fixed; left: 50%; top: 63%; width: 220px; height: 10px; transform: translateX(-50%); background: rgba(0, 0, 0, 0.6); border-radius: 5px; overflow: hidden; }
     #holdbar > div { height: 100%; width: 0; background: #ffd400; }
     #bubbles { position: fixed; inset: 0; pointer-events: none; z-index: 3; }
-    .bubble { position: absolute; transform: translate(-50%, -100%); max-width: 260px; padding: 6px 10px; background: rgba(255, 255, 255, 0.95); color: #1b1b1b; border-radius: 10px; font-size: 13px; line-height: 1.3; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); white-space: normal; }
-    .bubble::after { content: ""; position: absolute; left: 50%; bottom: -7px; margin-left: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: rgba(255, 255, 255, 0.95); }
-    #dialog { position: fixed; left: 50%; bottom: 70px; transform: translateX(-50%); width: min(640px, 92vw); background: rgba(16, 20, 26, 0.94); color: #f1f1f1; border: 1px solid #f5c518; border-radius: 10px; padding: 12px 16px; z-index: 6; font-size: 15px; line-height: 1.4; }
-    #dialog .who { color: #f5c518; font-weight: bold; margin-bottom: 4px; }
-    #dialog .hint { color: #9aa4ad; font-size: 12px; margin-top: 6px; text-align: right; }
-    #dialog button { display: block; width: 100%; text-align: left; margin: 4px 0; padding: 7px 10px; background: #26303b; color: #fff; border: 1px solid #3b4856; border-radius: 6px; font-size: 14px; cursor: pointer; }
-    #dialog button:hover { background: #33414f; border-color: #f5c518; }
+    .bubble { position: absolute; transform: translate(-50%, -100%); width: max-content; max-width: min(245px, 68vw); padding: 6px 10px; background: rgba(29, 25, 34, .94); color: #f7f2fc; border: 1px solid #795598; border-radius: 7px; font: 500 13px/1.35 system-ui, sans-serif; box-shadow: 0 3px 12px #0007; overflow-wrap: anywhere; }
+    .bubble::after { content: ""; position: absolute; left: 50%; bottom: -5px; width: 8px; height: 8px; transform: translateX(-50%) rotate(45deg); background: #211b29; border-right: 1px solid #795598; border-bottom: 1px solid #795598; }
+    .bubble b { color: #e4caff; }
+    #dialog { position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); transform: translateX(-50%); box-sizing: border-box; width: min(680px, calc(100vw - 32px)); max-height: 68dvh; overflow-y: auto; overscroll-behavior: contain; background: rgba(27, 24, 31, .96); color: #f7f2fa; border: 1px solid #775295; border-top: 2px solid #ae82d9; border-radius: 9px; padding: 13px 17px; z-index: 10; font: 500 15px/1.5 system-ui, sans-serif; box-shadow: 0 14px 40px #0008; overflow-wrap: anywhere; opacity: 1; visibility: visible; transition: opacity .16s ease, visibility .16s; }
+    #dialog.hidden { display: block !important; opacity: 0; visibility: hidden; pointer-events: none; }
+    #dialog .dialog-speaker { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    #dialog .dialog-portrait { width: 36px; height: 40px; object-fit: cover; border: 1px solid #9a72bd; border-radius: 5px; }
+    #dialog .who { color: #e8d2ff; font-weight: 750; line-height: 1.2; }
+    #dialog .dialog-role { color: #c4b8cd; font-size: 12px; margin-top: 2px; }
+    #dialog button { display: block; width: 100%; min-height: 44px; text-align: left; padding: 6px 10px; background: #32283e; color: #fff; border: 1px solid #69507e; border-radius: 6px; font: inherit; cursor: pointer; }
+    #dialog button:hover, #dialog button:focus-visible { background: #483456; outline: 2px solid #d6b1f5; outline-offset: -2px; }
+    #dialog .dialog-choices { display: grid; gap: 5px; }
+    #dialog [data-choice] span { display: inline-block; min-width: 1.5em; margin-right: .25em; color: #dbc1f4; font-weight: 700; }
+    #dialog .continue { width: max-content; max-width: 100%; margin: 4px 0 0 auto; border-color: transparent; background: transparent; color: #ddc9ec; font-size: 13px; }
+    body.dlg :is(#quest,#prompt,#mapbox,#help,#status,#holdbar,#flash,#crosshair,#bubbles,#subtitles,#topbar) { display: none !important; }
+    @media (prefers-reduced-motion: reduce) { #dialog { transition: none; } }
     #inventory { margin-top: 6px; color: #9fd3ff; font-size: 13px; }
     #settings .danger { background: #8e2b2b; margin-left: 6px; }
     /* v35: Developer Mode – kvestu vadība un God Mode (ar peli un skārienu; panelis ritinās) */
@@ -220,8 +229,6 @@
     body.touch #minimap.big { height: min(86vh, 560px); }
     body.touch #prompt { top: auto; bottom: calc(max(12px, env(safe-area-inset-bottom)) + 150px); right: max(10px, env(safe-area-inset-right)); left: auto; transform: none; max-width: 46vw; font-size: 12.5px; padding: 4px 9px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     body.touch #flash { top: 12%; font-size: 14px; max-width: 80vw; }
-    body.touch #dialog { bottom: max(10px, env(safe-area-inset-bottom)); width: min(560px, 64vw); font-size: 14px; padding: 8px 12px; max-height: 46vh; overflow-y: auto; }
-    body.touch #dialog button { padding: 10px 10px; font-size: 14px; }
     body.touch #settings { top: 56px; right: 8px; width: min(260px, 80vw); max-height: 80vh; overflow-y: auto; }
     body.touch #raceBig { font-size: 72px; }
     #touchUi { position: fixed; inset: 0; z-index: 9; pointer-events: none; }
@@ -253,8 +260,12 @@
       body.touch #touchUi .tc-zone { width: 50vw; height: 46vh; }
       body.touch #quest { max-width: min(60vw, 300px); }
     }
-    body.touch #dialog { top: max(8px, env(safe-area-inset-top)); bottom: auto; width: min(560px, calc(100vw - 2 * max(10px, env(safe-area-inset-left), env(safe-area-inset-right)))); max-height: 58vh; z-index: 10; }
-    body.touch.dlg #quest, body.touch.dlg #prompt, body.touch.dlg #mapbox, body.touch.dlg #flash { display: none !important; }
+    body.touch #dialog { left: auto; right: max(10px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); transform: none; width: min(600px, calc(58vw - max(10px, env(safe-area-inset-right)) - 72px)); max-height: 72dvh; font-size: 14px; padding: 8px 12px; }
+    body.touch.dlg #touchUi :is(.tc-acts,.tc-fixed,.tc-menu,.tc-sheet,.tc-rotate) { display: none !important; }
+    @media (orientation: portrait) {
+      body.touch #dialog { width: calc(100vw - 2 * max(12px, env(safe-area-inset-left), env(safe-area-inset-right))); bottom: calc(177px + env(safe-area-inset-bottom)); max-height: calc(100dvh - 199px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+      body.touch.dlg #touchUi .tc-zone { height: 105px; }
+    }
     body.touch #minimap.big { max-width: calc(100vw - 16px - env(safe-area-inset-left) - env(safe-area-inset-right)); object-fit: contain; }
     body.touch #flash { top: calc(max(8px, env(safe-area-inset-top)) + 46px); }
     body.touch #settings { box-sizing: border-box; top: max(8px, env(safe-area-inset-top)); right: max(8px, env(safe-area-inset-right)); width: min(300px, calc(100vw - 16px)); max-height: calc(100vh - 16px - env(safe-area-inset-top)); z-index: 14; }
@@ -287,14 +298,15 @@
     #subtitles { position: fixed; left: 0; right: 0; bottom: calc(12vh + 10px); z-index: 32; box-sizing: border-box; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
     #subtitles.hidden, body.career-scene #subtitles { display: none; }
     #subtitles .sub-line { margin: 0; max-width: min(900px, 100%); box-sizing: border-box; padding: 3px 10px; border-radius: 4px; background: rgba(0, 0, 0, 0.55); color: #fff; text-align: center; font: 600 clamp(14px, 2.4vw, 22px) / 1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #000, 0 0 4px #000; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
-    #subtitles .sub-line b { color: #ffd400; font-weight: 700; }
+    #subtitles .sub-line b { color: #e8d2ff; font-weight: 700; }
     body.cutscene #bubbles { display: none !important; }
     /* dialoga logs ainas laikā – subtitru stilā virs apakšējās joslas; atbilžu pogas paliek (arī skārienā) */
-    body.cutscene #dialog, body.touch.cutscene #dialog { top: auto; bottom: calc(12vh + 8px); left: 50%; transform: translateX(-50%); width: calc(100vw - 2 * max(16px, env(safe-area-inset-left), env(safe-area-inset-right))); max-width: 900px; max-height: calc(76vh - 16px); overflow-y: auto; box-sizing: border-box; z-index: 32; background: rgba(0, 0, 0, 0.6); border: 0; border-radius: 6px; padding: 6px 12px; text-align: center; overflow-wrap: anywhere; }
-    body.cutscene #dialog .who { display: inline; color: #ffd400; margin: 0; }
+    body.cutscene #dialog, body.touch.cutscene #dialog { bottom: calc(max(12vh, env(safe-area-inset-bottom)) + 8px); left: 50%; right: auto; transform: translateX(-50%); width: calc(100vw - 2 * max(16px, env(safe-area-inset-left), env(safe-area-inset-right))); max-width: 900px; max-height: calc(76dvh - 16px); z-index: 32; background: rgba(0, 0, 0, .66); border: 0; border-radius: 6px; padding: 6px 12px; text-align: center; box-shadow: none; }
+    body.cutscene #dialog .dialog-speaker, body.cutscene #dialog .dialog-speaker > div, body.cutscene #dialog .who { display: inline; }
+    body.cutscene #dialog :is(.dialog-portrait,.dialog-role) { display: none; }
     body.cutscene #dialog .who::after { content: ": "; }
     body.cutscene #dialog .line { display: inline; font: 600 clamp(14px, 2.4vw, 22px) / 1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #000; }
-    body.cutscene #dialog .hint { text-align: center; margin-top: 2px; }
+    body.cutscene #dialog .continue { margin: 0 auto; }
     body.cutscene #dialog button { text-align: center; min-height: 44px; }
     @media (max-height: 420px) {
       #subtitles { bottom: calc(12vh + 4px); }
@@ -351,8 +363,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-BBs3lc86.js"></script>
-  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/i18n-DzV0AyRp.js">
+  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-BWQZtcZj.js"></script>
+  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/i18n-Cv2Vm4VH.js">
 </head>
 <body>
   <!-- v28: ielādes ekrāns (progress – src/boot/boot.js, runtime.js) -->
@@ -438,6 +450,8 @@
     <label for="gfxSelect" class="row" data-i18n="ui.settings.graphics"></label>
     <select id="gfxSelect"><option value="auto" data-i18n="ui.settings.graphics.auto"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="medium" data-i18n="ui.settings.graphics.medium"></option><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="ultra" data-i18n="ui.settings.graphics.ultra"></option></select>
     <p class="note" data-i18n="ui.settings.graphics.hint"></p>
+    <label for="namesSelect" class="row" data-i18n="ui.settings.names"></label>
+    <select id="namesSelect"><option value="off" data-i18n="ui.settings.names.off"></option><option value="near" data-i18n="ui.settings.names.near"></option><option value="look" data-i18n="ui.settings.names.look"></option><option value="always" data-i18n="ui.settings.names.always"></option></select>
     <label class="row"><input id="statsSelect" type="checkbox" /> <span data-i18n="ui.settings.shareStats"></span></label>
     <p class="note" data-i18n="ui.settings.stats.what"></p>
     <p class="note" id="statsNote" aria-live="polite"></p>

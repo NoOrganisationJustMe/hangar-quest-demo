@@ -1,0 +1,1983 @@
+{
+ "format": "magic-mro-npc-config",
+ "schema": 1,
+ "version": 1,
+ "updated": "2026-12-16T12:17:40.979Z",
+ "npcs": {
+  "seat:DK-14-1": {
+   "identity": {
+    "firstName": "Paul",
+    "lastName": "Hughes",
+    "displayName": "Paul Hughes",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-14-2": {
+   "identity": {
+    "firstName": "Adam",
+    "lastName": "Hunt",
+    "displayName": "Adam Hunt",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-14-3": {
+   "identity": {
+    "firstName": "Anita",
+    "lastName": "Break",
+    "displayName": "Anita Break",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-14-4": {
+   "identity": {
+    "firstName": "Sid",
+    "lastName": "Ewinder",
+    "displayName": "Sid Ewinder",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-32-1": {
+   "identity": {
+    "firstName": "Tom",
+    "lastName": "Fletcher",
+    "displayName": "Tom Fletcher",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-32-2": {
+   "identity": {
+    "firstName": "Rein",
+    "lastName": "Kuusk",
+    "displayName": "Rein Kuusk",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "CR-BAY1": {
+   "identity": {
+    "firstName": "Frank",
+    "lastName": "Cooper",
+    "displayName": "Frank Cooper",
+    "jobTitle": "Check Runner (Bay 1)",
+    "department": "Check Runners",
+    "description": "Plans and runs the checks in Bay 1.",
+    "location": "Bay 1 office"
+   },
+   "look": null
+  },
+  "CR-BAY2": {
+   "identity": {
+    "firstName": "George",
+    "lastName": "Whitfield",
+    "displayName": "George",
+    "jobTitle": "Check Runner (Bay 2)",
+    "department": "Check Runners",
+    "description": "Bay 2 check runner who hands out most jobs.",
+    "location": "Bay 2 office"
+   },
+   "look": null
+  },
+  "seat:DK-13-1": {
+   "identity": {
+    "firstName": "Phil",
+    "lastName": "Upp",
+    "displayName": "Phil Upp",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "location": "Avionics room"
+   },
+   "look": null
+  },
+  "seat:DK-13-2": {
+   "identity": {
+    "firstName": "Owen",
+    "lastName": "Price",
+    "displayName": "Owen Price",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "location": "Avionics room"
+   },
+   "look": null
+  },
+  "seat:DK-13-3": {
+   "identity": {
+    "firstName": "Sophie",
+    "lastName": "Bell",
+    "displayName": "Sophie Bell",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "location": "Avionics room"
+   },
+   "look": null
+  },
+  "seat:DK-13-4": {
+   "identity": {
+    "firstName": "Peeter",
+    "lastName": "Vaher",
+    "displayName": "Peeter Vaher",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "location": "Avionics room"
+   },
+   "look": null
+  },
+  "seat:DK-L13-1": {
+   "identity": {
+    "firstName": "Faye",
+    "lastName": "Tality",
+    "displayName": "Faye Tality",
+    "jobTitle": "Office 13 Clerk",
+    "department": "Other NPCs",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "seat:DK-L13-2": {
+   "identity": {
+    "firstName": "Lucy",
+    "lastName": "Adams",
+    "displayName": "Lucy Adams",
+    "jobTitle": "Office 13 Clerk",
+    "department": "Other NPCs",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "seat:DK-L15-1": {
+   "identity": {
+    "firstName": "Piret",
+    "lastName": "Saks",
+    "displayName": "Piret Saks",
+    "jobTitle": "Quality Engineer",
+    "department": "QA",
+    "location": "QA"
+   },
+   "look": null
+  },
+  "seat:DK-L15-2": {
+   "identity": {
+    "firstName": "Ella",
+    "lastName": "Vator",
+    "displayName": "Ella Vator",
+    "jobTitle": "Quality Engineer",
+    "department": "QA",
+    "location": "QA"
+   },
+   "look": null
+  },
+  "MECH-G-NW": {
+   "identity": {
+    "firstName": "Steve",
+    "lastName": "Walker",
+    "displayName": "Steve Walker",
+    "jobTitle": "Platform Mechanic (Bay 1)",
+    "department": "Bay 1",
+    "description": "Moves the Bay 1 platforms."
+   },
+   "look": null
+  },
+  "MECH-G-SE": {
+   "identity": {
+    "firstName": "Maarja",
+    "lastName": "Mets",
+    "displayName": "Maarja Mets",
+    "jobTitle": "Platform Mechanic (Bay 2)",
+    "department": "Bay 2",
+    "description": "Moves the Bay 2 platforms."
+   },
+   "look": null
+  },
+  "BOSS-19": {
+   "identity": {
+    "firstName": "Toomas",
+    "lastName": "Kask",
+    "displayName": "Toomas Kask",
+    "jobTitle": "Base Maintenance Director",
+    "department": "Management",
+    "description": "Runs base maintenance from the corner office.",
+    "location": "Maintenance director office"
+   },
+   "look": null
+  },
+  "seat:DK-16": {
+   "identity": {
+    "firstName": "Bill",
+    "lastName": "Ding",
+    "displayName": "Bill Ding",
+    "jobTitle": "Facility Supervisor",
+    "department": "Facility",
+    "description": "Looks after the building.",
+    "location": "Facility supervisor"
+   },
+   "look": null
+  },
+  "seat:DK-IT-1": {
+   "identity": {
+    "firstName": "Liis",
+    "lastName": "Ilves",
+    "displayName": "Liis Ilves",
+    "jobTitle": "IT Specialist",
+    "department": "IT",
+    "location": "IT Office"
+   },
+   "look": null
+  },
+  "HR-MARY": {
+   "identity": {
+    "firstName": "Mary",
+    "lastName": "Collins",
+    "displayName": "Mary",
+    "jobTitle": "HR Specialist",
+    "department": "HR",
+    "description": "Organises school visits and keeps the paperwork moving.",
+    "location": "HR"
+   },
+   "look": null
+  },
+  "HR-LEAD": {
+   "identity": {
+    "firstName": "Kersti",
+    "lastName": "Raud",
+    "displayName": "Kersti Raud",
+    "jobTitle": "Head of HR",
+    "department": "HR",
+    "location": "HR"
+   },
+   "look": null
+  },
+  "PAINT-SUP": {
+   "identity": {
+    "firstName": "Sandy",
+    "lastName": "Paper",
+    "displayName": "Sandy Paper",
+    "jobTitle": "Paintshop Supervisor",
+    "department": "Paintshop",
+    "description": "Smooth operator.",
+    "location": "Paintshop Supervisor"
+   },
+   "look": null
+  },
+  "stand:LW-26-1": {
+   "identity": {
+    "firstName": "Neil",
+    "lastName": "Down",
+    "displayName": "Neil Down",
+    "jobTitle": "Storage Clerk",
+    "department": "Bay 1",
+    "location": "Bay 1 storage"
+   },
+   "look": null
+  },
+  "stand:LW-26-3": {
+   "identity": {
+    "firstName": "Chris",
+    "lastName": "Barker",
+    "displayName": "Chris Barker",
+    "jobTitle": "Storage Clerk",
+    "department": "Bay 1",
+    "location": "Bay 1 storage"
+   },
+   "look": null
+  },
+  "seat:DK-30-1": {
+   "identity": {
+    "firstName": "Joe",
+    "lastName": "Palmer",
+    "displayName": "Joe Palmer",
+    "jobTitle": "Storage Clerk",
+    "department": "Bay 2",
+    "location": "Bay 2 storage"
+   },
+   "look": null
+  },
+  "LINE-SHIFT-LEADER": {
+   "identity": {
+    "firstName": "Emil",
+    "lastName": "Voss",
+    "displayName": "Emil Voss",
+    "jobTitle": "Line Maintenance Shift Leader",
+    "department": "Bay 2",
+    "description": "Leads the line maintenance shift.",
+    "location": "Bay 2 storage"
+   },
+   "look": null
+  },
+  "seat:DK-30-3": {
+   "identity": {
+    "firstName": "Lou",
+    "lastName": "Bricant",
+    "displayName": "Lou Bricant",
+    "jobTitle": "Storage Clerk",
+    "department": "Bay 2",
+    "location": "Bay 2 storage"
+   },
+   "look": null
+  },
+  "seat:DK-SEC": {
+   "identity": {
+    "firstName": "Andres",
+    "lastName": "Lepp",
+    "displayName": "Andres Lepp",
+    "jobTitle": "Security Officer",
+    "department": "Security",
+    "location": "Security"
+   },
+   "look": null
+  },
+  "stand:CAL-11-1": {
+   "identity": {
+    "firstName": "Cally",
+    "lastName": "Brand",
+    "nickname": "Calibration Cally",
+    "displayName": "Calibration Cally",
+    "jobTitle": "Calibration Technician",
+    "department": "Toolstore",
+    "description": "Calibrates every torque wrench in the building.",
+    "location": "Tool calibration"
+   },
+   "look": null
+  },
+  "stand:LW-16": {
+   "identity": {
+    "firstName": "Jack",
+    "lastName": "Hammer",
+    "displayName": "Jack Hammer",
+    "jobTitle": "Facility Technician",
+    "department": "Facility",
+    "location": "Facility"
+   },
+   "look": null
+  },
+  "seat:DK-L12-1": {
+   "identity": {
+    "firstName": "Steve",
+    "lastName": "Bishop",
+    "displayName": "Steve Bishop",
+    "jobTitle": "Marketing Specialist",
+    "department": "Marketing",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "seat:DK-L28-1": {
+   "identity": {
+    "firstName": "Andy",
+    "lastName": "Parker",
+    "displayName": "Andy Parker",
+    "jobTitle": "Marketing Specialist",
+    "department": "Marketing",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "seat:DK-L28-2": {
+   "identity": {
+    "firstName": "Tiina",
+    "lastName": "Mänd",
+    "displayName": "Tiina Mänd",
+    "jobTitle": "Marketing Specialist",
+    "department": "Marketing",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "seat:DK-L11-1": {
+   "identity": {
+    "firstName": "Nina",
+    "lastName": "Burke",
+    "displayName": "Nina Burke",
+    "jobTitle": "Customer Representative",
+    "department": "Customer Representatives",
+    "location": "Customer Office"
+   },
+   "look": null
+  },
+  "seat:DK-L11-2": {
+   "identity": {
+    "firstName": "Dan",
+    "lastName": "Archer",
+    "displayName": "Dan Archer",
+    "jobTitle": "Customer Representative",
+    "department": "Customer Representatives",
+    "location": "Customer Office"
+   },
+   "look": null
+  },
+  "seat:DK-L11-3": {
+   "identity": {
+    "firstName": "Ian",
+    "lastName": "Porter",
+    "displayName": "Ian Porter",
+    "jobTitle": "Customer Representative",
+    "department": "Customer Representatives",
+    "location": "Customer Office"
+   },
+   "look": null
+  },
+  "seat:DK-L11-4": {
+   "identity": {
+    "firstName": "Annika",
+    "lastName": "Sild",
+    "displayName": "Annika Sild",
+    "jobTitle": "Customer Representative",
+    "department": "Customer Representatives",
+    "location": "Customer Office"
+   },
+   "look": null
+  },
+  "seat:DK-26-1": {
+   "identity": {
+    "firstName": "Ken",
+    "lastName": "Tool",
+    "displayName": "Ken Tool",
+    "jobTitle": "Maintenance Engineer",
+    "department": "Other NPCs",
+    "location": "Engineering office"
+   },
+   "look": null
+  },
+  "seat:DK-26-2": {
+   "identity": {
+    "firstName": "Anna",
+    "lastName": "Price",
+    "displayName": "Anna Price",
+    "jobTitle": "Maintenance Engineer",
+    "department": "Other NPCs",
+    "location": "Engineering office"
+   },
+   "look": null
+  },
+  "seat:DK-26-4": {
+   "identity": {
+    "firstName": "Ben",
+    "lastName": "Collins",
+    "displayName": "Ben Collins",
+    "jobTitle": "Maintenance Engineer",
+    "department": "Other NPCs",
+    "location": "Engineering office"
+   },
+   "look": null
+  },
+  "seat:DK-26-5": {
+   "identity": {
+    "firstName": "Aivar",
+    "lastName": "Lõhmus",
+    "displayName": "Aivar Lõhmus",
+    "jobTitle": "Maintenance Engineer",
+    "department": "Other NPCs",
+    "location": "Engineering office"
+   },
+   "look": null
+  },
+  "seat:DK-26-6": {
+   "identity": {
+    "firstName": "Claire",
+    "lastName": "Fox",
+    "displayName": "Claire Fox",
+    "jobTitle": "Maintenance Engineer",
+    "department": "Other NPCs",
+    "location": "Engineering office"
+   },
+   "look": null
+  },
+  "FRONT-DESK": {
+   "identity": {
+    "firstName": "Kim",
+    "lastName": "Lambert",
+    "displayName": "Kim Lambert",
+    "jobTitle": "Receptionist",
+    "department": "HR",
+    "description": "Front desk – greets visitors in the lounge.",
+    "location": "Lounge"
+   },
+   "look": null
+  },
+  "GUARD-XRAY": {
+   "identity": {
+    "firstName": "Ray",
+    "lastName": "Dar",
+    "displayName": "Ray Dar",
+    "jobTitle": "X-ray Operator",
+    "department": "Security",
+    "description": "Watches the scanner screen.",
+    "location": "Security checkpoint"
+   },
+   "look": null
+  },
+  "GUARD-WAND": {
+   "identity": {
+    "firstName": "Barb",
+    "lastName": "Dwyer",
+    "displayName": "Barb Dwyer",
+    "jobTitle": "Security Guard",
+    "department": "Security",
+    "description": "Checks everyone with the wand at the checkpoint.",
+    "location": "Security checkpoint"
+   },
+   "look": null
+  },
+  "MCKAIDER": {
+   "identity": {
+    "firstName": "Ian",
+    "lastName": "McKaider",
+    "displayName": "Ian McKaider",
+    "jobTitle": "Bay 2 Wing Zone Leader",
+    "department": "Bay 2",
+    "description": "Wing zone leader in Bay 2.",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "seat:DK-L14-SHADOW": {
+   "identity": {
+    "firstName": "Kate",
+    "lastName": "Morgan",
+    "displayName": "Kate Morgan",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-SUBAPP": {
+   "identity": {
+    "firstName": "Diane",
+    "lastName": "Shaw",
+    "displayName": "Diane Shaw",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-SUBST": {
+   "identity": {
+    "firstName": "Polly",
+    "lastName": "Ester",
+    "displayName": "Polly Ester",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-INTERN": {
+   "identity": {
+    "firstName": "Emma",
+    "lastName": "Clarke",
+    "displayName": "Emma Clarke",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-DASST": {
+   "identity": {
+    "firstName": "Rob",
+    "lastName": "Mason",
+    "displayName": "Rob Mason",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-DEPUTY": {
+   "identity": {
+    "firstName": "Joanna",
+    "lastName": "Pike",
+    "displayName": "Joanna Pike",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-JUNIOR": {
+   "identity": {
+    "firstName": "Beth",
+    "lastName": "Carver",
+    "displayName": "Beth Carver",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-MP": {
+   "identity": {
+    "firstName": "Hannah",
+    "lastName": "Cole",
+    "displayName": "Hannah Cole",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "seat:DK-L14-SENIOR": {
+   "identity": {
+    "firstName": "Matt",
+    "lastName": "Harrison",
+    "displayName": "Matt Harrison",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "COMP-SUP": {
+   "identity": {
+    "firstName": "Priit",
+    "lastName": "Sepp",
+    "displayName": "Priit Sepp",
+    "jobTitle": "Composite Supervisor",
+    "department": "Composite",
+    "description": "Supervises the composite workshop.",
+    "location": "Composite workshop"
+   },
+   "look": null
+  },
+  "pete": {
+   "identity": {
+    "firstName": "Pete",
+    "lastName": "Harlow",
+    "displayName": "Pete",
+    "jobTitle": "Shift Leader",
+    "department": "Bay 1",
+    "description": "Meets every new mechanic at the gate and knows every bolt in the hangar."
+   },
+   "look": null
+  },
+  "tony": {
+   "identity": {
+    "firstName": "Tony",
+    "lastName": "Russo",
+    "displayName": "Tony",
+    "jobTitle": "Toolstore Keeper",
+    "department": "Toolstore",
+    "description": "Issues tools, trains newcomers and counts every socket twice.",
+    "location": "Toolstore"
+   },
+   "look": null
+  },
+  "danny": {
+   "identity": {
+    "firstName": "Danny",
+    "lastName": "Brooks",
+    "displayName": "Danny",
+    "jobTitle": "Heavy Maintenance Mechanic",
+    "department": "Bay 1",
+    "description": "Big, strong and always ready to push something heavy."
+   },
+   "look": null
+  },
+  "sam": {
+   "identity": {
+    "firstName": "Sam",
+    "lastName": "Fletcher",
+    "nickname": "Sheety Sam",
+    "displayName": "Sheety Sam",
+    "jobTitle": "Sheet Metal Mechanic",
+    "department": "Sheet Metal",
+    "description": "Runs the sheet metal workshop.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "mary": {
+   "identity": {
+    "firstName": "Mary",
+    "lastName": "Collins",
+    "displayName": "Mary",
+    "jobTitle": "HR Specialist",
+    "department": "HR",
+    "description": "Mary on a school visit (same person as at the HR desk)."
+   },
+   "look": null
+  },
+  "amy": {
+   "identity": {
+    "firstName": "Amy",
+    "lastName": "Parker",
+    "displayName": "Amy",
+    "jobTitle": "Waiting Area Supervisor",
+    "department": "Bay 2",
+    "description": "Keeps an eye on the waiting area."
+   },
+   "look": null
+  },
+  "ZL-ENGINE": {
+   "identity": {
+    "firstName": "Jacob",
+    "lastName": "Hale",
+    "displayName": "Jacob",
+    "jobTitle": "Engine Team Zone Leader",
+    "department": "Engine Team",
+    "description": "Leads the engine team in Bay 2.",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "GS-HELPER": {
+   "identity": {
+    "firstName": "Otto",
+    "lastName": "Pilot",
+    "displayName": "Otto Pilot",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team",
+    "description": "Helps with the gear swing.",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "INT-WS-1": {
+   "identity": {
+    "firstName": "Liene",
+    "lastName": "Ozola",
+    "displayName": "Liene Ozola",
+    "jobTitle": "Interior Mechanic",
+    "department": "Interior Team",
+    "description": "Measures cabins and makes carpets.",
+    "location": "Interior workshop"
+   },
+   "look": null
+  },
+  "INT-WS-2": {
+   "identity": {
+    "firstName": "Guntis",
+    "lastName": "Kalniņš",
+    "displayName": "Guntis Kalniņš",
+    "jobTitle": "Interior Mechanic",
+    "department": "Interior Team",
+    "description": "Measures cabins and makes carpets.",
+    "location": "Interior workshop"
+   },
+   "look": null
+  },
+  "crew1": {
+   "identity": {
+    "firstName": "Dave",
+    "lastName": "Miller",
+    "displayName": "Dave Miller",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Danny's crew.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "crew2": {
+   "identity": {
+    "firstName": "Kalle",
+    "lastName": "Põld",
+    "displayName": "Kalle Põld",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Danny's crew.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "crew3": {
+   "identity": {
+    "firstName": "Kadri",
+    "lastName": "Kivi",
+    "displayName": "Kadri Kivi",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Danny's crew.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "BG-MECH-1": {
+   "identity": {
+    "firstName": "Lauri",
+    "lastName": "Tamm",
+    "displayName": "Lauri Tamm",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team"
+   },
+   "look": null
+  },
+  "BG-MECH-2": {
+   "identity": {
+    "firstName": "Alex",
+    "lastName": "Reid",
+    "displayName": "Alex Reid",
+    "jobTitle": "GSE Mechanic",
+    "department": "GSE"
+   },
+   "look": null
+  },
+  "BG-MECH-3": {
+   "identity": {
+    "firstName": "Ruth",
+    "lastName": "Barlow",
+    "displayName": "Ruth Barlow",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics"
+   },
+   "look": null
+  },
+  "BG-MECH-4": {
+   "identity": {
+    "firstName": "Luke",
+    "lastName": "Spencer",
+    "displayName": "Luke Spencer",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "BG-MECH-5": {
+   "identity": {
+    "firstName": "Madis",
+    "lastName": "Sild",
+    "displayName": "Madis Sild",
+    "jobTitle": "Structures Mechanic",
+    "department": "Sheet Metal"
+   },
+   "look": null
+  },
+  "BG-MECH-6": {
+   "identity": {
+    "firstName": "Walt",
+    "lastName": "Age",
+    "displayName": "Walt Age",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team"
+   },
+   "look": null
+  },
+  "BG-MECH-7": {
+   "identity": {
+    "firstName": "Helen",
+    "lastName": "Ward",
+    "displayName": "Helen Ward",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "BG-MECH-8": {
+   "identity": {
+    "firstName": "Tõnu",
+    "lastName": "Mägi",
+    "displayName": "Tõnu Mägi",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1"
+   },
+   "look": null
+  },
+  "amb:DK-32B-1-sitter": {
+   "identity": {
+    "firstName": "Crystal",
+    "lastName": "Ball",
+    "displayName": "Crystal Ball",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Mechanics room"
+   },
+   "look": null
+  },
+  "amb:DK-33-2-sitter": {
+   "identity": {
+    "firstName": "Laura",
+    "lastName": "Hughes",
+    "displayName": "Laura Hughes",
+    "jobTitle": "Planning Assistant",
+    "department": "Check Runners",
+    "location": "Bay 1 office"
+   },
+   "look": null
+  },
+  "amb:FC-33-assistant": {
+   "identity": {
+    "firstName": "Annie",
+    "lastName": "Versary",
+    "displayName": "Annie Versary",
+    "jobTitle": "Planning Assistant",
+    "department": "Check Runners",
+    "location": "Bay 1 office"
+   },
+   "look": null
+  },
+  "amb:DK-15-1-sitter": {
+   "identity": {
+    "firstName": "Sue",
+    "lastName": "Flay",
+    "displayName": "Sue Flay",
+    "jobTitle": "Planning Assistant",
+    "department": "Check Runners",
+    "location": "Bay 2 office"
+   },
+   "look": null
+  },
+  "amb:WC-CUB-occupant": {
+   "identity": {
+    "firstName": "Hugo",
+    "lastName": "First",
+    "displayName": "Hugo First",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Toilet"
+   },
+   "look": null
+  },
+  "amb:WC-UR-user": {
+   "identity": {
+    "firstName": "Carl",
+    "lastName": "Dixon",
+    "displayName": "Carl Dixon",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Toilet"
+   },
+   "look": null
+  },
+  "amb:SAUNA-BENCH-bather1": {
+   "identity": {
+    "firstName": "Jaan",
+    "lastName": "Tamm",
+    "displayName": "Jaan Tamm",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "description": "Sauna veteran.",
+    "location": "Sauna"
+   },
+   "look": null
+  },
+  "amb:SAUNA-BENCH-bather2": {
+   "identity": {
+    "firstName": "Urmas",
+    "lastName": "Laur",
+    "displayName": "Urmas Laur",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Sauna regular.",
+    "location": "Sauna"
+   },
+   "look": null
+  },
+  "amb:TF-KA-player1": {
+   "identity": {
+    "firstName": "Max",
+    "lastName": "Torque",
+    "displayName": "Max Torque",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team",
+    "description": "Foosball champion.",
+    "location": "Stairwell A"
+   },
+   "look": null
+  },
+  "amb:TF-KA-player2": {
+   "identity": {
+    "firstName": "Pat",
+    "lastName": "Pending",
+    "displayName": "Pat Pending",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team",
+    "description": "Foosball challenger.",
+    "location": "Stairwell A"
+   },
+   "look": null
+  },
+  "amb:MONEY-TABLE-counter": {
+   "identity": {
+    "firstName": "Penny",
+    "lastName": "Wise",
+    "displayName": "Penny Wise",
+    "jobTitle": "Accountant",
+    "department": "Finance",
+    "description": "Counts every cent.",
+    "location": "Finance"
+   },
+   "look": null
+  },
+  "amb:DT-10-0-1": {
+   "identity": {
+    "firstName": "Margus",
+    "lastName": "Kõiv",
+    "displayName": "Margus Kõiv",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Breakroom"
+   },
+   "look": null
+  },
+  "amb:INSP-L-inspector": {
+   "identity": {
+    "firstName": "Terry",
+    "lastName": "Bull",
+    "displayName": "Terry Bull",
+    "jobTitle": "Quality Inspector",
+    "department": "QA",
+    "description": "Inspects parts in the south lobby.",
+    "location": "South lobby"
+   },
+   "look": null
+  },
+  "amb:SEW-34-1-worker": {
+   "identity": {
+    "firstName": "Bob",
+    "lastName": "Rivet",
+    "displayName": "Bob Rivet",
+    "jobTitle": "Upholsterer",
+    "department": "Interior Team",
+    "location": "Interior workshop"
+   },
+   "look": null
+  },
+  "amb:CUT-34-cutter1": {
+   "identity": {
+    "firstName": "Wes",
+    "lastName": "Tbound",
+    "displayName": "Wes Tbound",
+    "jobTitle": "Upholsterer",
+    "department": "Interior Team",
+    "location": "Interior workshop"
+   },
+   "look": null
+  },
+  "amb:CUT-34-cutter2": {
+   "identity": {
+    "firstName": "Jenny",
+    "lastName": "Marsh",
+    "displayName": "Jenny Marsh",
+    "jobTitle": "Upholsterer",
+    "department": "Interior Team",
+    "location": "Interior workshop"
+   },
+   "look": null
+  },
+  "amb:MFP-15-assistant": {
+   "identity": {
+    "firstName": "Helena",
+    "lastName": "Tali",
+    "displayName": "Helena Tali",
+    "jobTitle": "Planning Assistant",
+    "department": "Check Runners",
+    "location": "Bay 2 office"
+   },
+   "look": null
+  },
+  "work:AV-BENCH-1": {
+   "identity": {
+    "firstName": "Barry",
+    "lastName": "Cable",
+    "displayName": "Barry Cable",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "description": "Wires everything twice.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "O13-SUBJECT": {
+   "identity": {
+    "firstName": "Hugh",
+    "lastName": "Mann",
+    "displayName": "Hugh Mann",
+    "jobTitle": "Test Subject",
+    "department": "Other NPCs",
+    "description": "Volunteered for Office 13. Probably.",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "sorter1": {
+   "identity": {
+    "firstName": "Rick",
+    "lastName": "O'Shea",
+    "displayName": "Rick O'Shea",
+    "jobTitle": "Office 13 Clerk",
+    "department": "Other NPCs",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "lead": {
+   "identity": {
+    "firstName": "Zoe",
+    "lastName": "Lambert",
+    "displayName": "Zoe Lambert",
+    "jobTitle": "Office 13 Clerk",
+    "department": "Other NPCs",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "envelope": {
+   "identity": {
+    "firstName": "Rose",
+    "lastName": "Bush",
+    "displayName": "Rose Bush",
+    "jobTitle": "Office 13 Clerk",
+    "department": "Other NPCs",
+    "location": "Office"
+   },
+   "look": null
+  },
+  "FIN-LAUNDRY": {
+   "identity": {
+    "firstName": "Robin",
+    "lastName": "Banks",
+    "displayName": "Robin Banks",
+    "jobTitle": "Finance Assistant",
+    "department": "Finance",
+    "description": "Very careful with money.",
+    "location": "Finance"
+   },
+   "look": null
+  },
+  "QA-TABLET": {
+   "identity": {
+    "firstName": "Al",
+    "lastName": "Wright",
+    "displayName": "Al Wright",
+    "jobTitle": "Quality Inspector",
+    "department": "QA",
+    "description": "Checks everything on the tablet – and it is all right.",
+    "location": "QA"
+   },
+   "look": null
+  },
+  "mtg:CT-67:1": {
+   "identity": {
+    "firstName": "Mo",
+    "lastName": "Torr",
+    "displayName": "Mo Torr",
+    "jobTitle": "Department Manager",
+    "department": "Management",
+    "location": "Meeting room 1"
+   },
+   "look": null
+  },
+  "mtg:CT-67:4": {
+   "identity": {
+    "firstName": "Dot",
+    "lastName": "Matrix",
+    "displayName": "Dot Matrix",
+    "jobTitle": "Department Manager",
+    "department": "Management",
+    "location": "Meeting room 1"
+   },
+   "look": null
+  },
+  "mtg:CT-67:10": {
+   "identity": {
+    "firstName": "Megan",
+    "lastName": "Ellis",
+    "displayName": "Megan Ellis",
+    "jobTitle": "Department Manager",
+    "department": "Management",
+    "location": "Meeting room 1"
+   },
+   "look": null
+  },
+  "mtg:CT-67:15": {
+   "identity": {
+    "firstName": "Megan",
+    "lastName": "Holt",
+    "displayName": "Megan Holt",
+    "jobTitle": "Department Manager",
+    "department": "Management",
+    "location": "Meeting room 1"
+   },
+   "look": null
+  },
+  "MTG-PRESENTER": {
+   "identity": {
+    "firstName": "Mark",
+    "lastName": "Turner",
+    "displayName": "Mark Turner",
+    "jobTitle": "Marketing Manager",
+    "department": "Marketing",
+    "description": "Presents the slides in the meeting room.",
+    "location": "Meeting room 1"
+   },
+   "look": null
+  },
+  "DANCER-1": {
+   "identity": {
+    "firstName": "Triin",
+    "lastName": "Org",
+    "displayName": "Triin Org",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "DANCER-2": {
+   "identity": {
+    "firstName": "Siiri",
+    "lastName": "Vaino",
+    "displayName": "Siiri Vaino",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "DANCER-3": {
+   "identity": {
+    "firstName": "Eve",
+    "lastName": "Rätsep",
+    "displayName": "Eve Rätsep",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "DANCER-4": {
+   "identity": {
+    "firstName": "Olivia",
+    "lastName": "Grant",
+    "displayName": "Olivia Grant",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "DANCER-5": {
+   "identity": {
+    "firstName": "Kai",
+    "lastName": "Kõrvits",
+    "displayName": "Kai Kõrvits",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Material planners"
+   },
+   "look": null
+  },
+  "SMK-RUDY": {
+   "identity": {
+    "firstName": "Rudy",
+    "lastName": "Lane",
+    "displayName": "Rudy Lane",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Takes his smoke breaks very seriously."
+   },
+   "look": null
+  },
+  "SMK-INGA": {
+   "identity": {
+    "firstName": "Inga",
+    "lastName": "Bērziņa",
+    "displayName": "Inga Bērziņa",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "description": "Smoke-break regular."
+   },
+   "look": null
+  },
+  "SMK-TOMS": {
+   "identity": {
+    "firstName": "Toms",
+    "lastName": "Liepiņš",
+    "displayName": "Toms Liepiņš",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Smoke-break regular."
+   },
+   "look": null
+  },
+  "WILLY": {
+   "identity": {
+    "firstName": "Willy",
+    "lastName": "Mopps",
+    "displayName": "Willy",
+    "jobTitle": "Floor Care Operator",
+    "department": "Facility",
+    "description": "Drives the floor cleaning machine."
+   },
+   "look": null
+  },
+  "CEO": {
+   "identity": {
+    "firstName": "Richard",
+    "lastName": "Sterling",
+    "displayName": "Richard Sterling",
+    "jobTitle": "Chief Executive Officer",
+    "department": "Management",
+    "description": "Loves his spinning chair.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "RACE-MECH": {
+   "identity": {
+    "firstName": "Gints",
+    "lastName": "Ozols",
+    "displayName": "Gints Ozols",
+    "jobTitle": "Warehouse Mechanic",
+    "department": "Warehouse",
+    "description": "Organises the pallet jack Grand Prix."
+   },
+   "look": null
+  },
+  "RACE-R2": {
+   "identity": {
+    "firstName": "Rachel",
+    "lastName": "Stone",
+    "displayName": "Rachel Stone",
+    "jobTitle": "Warehouse Operative",
+    "department": "Warehouse",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "RACE-R3": {
+   "identity": {
+    "firstName": "Simon",
+    "lastName": "Ward",
+    "displayName": "Simon Ward",
+    "jobTitle": "Warehouse Operative",
+    "department": "Warehouse",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "RACE-R4": {
+   "identity": {
+    "firstName": "Sean",
+    "lastName": "Doyle",
+    "displayName": "Sean Doyle",
+    "jobTitle": "Warehouse Operative",
+    "department": "Warehouse",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "ATA38-WORKER": {
+   "identity": {
+    "firstName": "Edgars",
+    "lastName": "Krūmiņš",
+    "displayName": "Edgars Krūmiņš",
+    "jobTitle": "Facility Technician",
+    "department": "Facility",
+    "description": "Water and waste systems (ATA 38)."
+   },
+   "look": null
+  },
+  "CRANE-MECH": {
+   "identity": {
+    "firstName": "Rob",
+    "lastName": "Harper",
+    "displayName": "Rob Harper",
+    "jobTitle": "Crane Operator",
+    "department": "GSE",
+    "description": "Runs the overhead crane trials."
+   },
+   "look": null
+  },
+  "COFFEE-MECH": {
+   "identity": {
+    "firstName": "Marty",
+    "lastName": "Fisher",
+    "displayName": "Marty Fisher",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "description": "Knows the best coffee in the breakroom.",
+    "location": "Breakroom"
+   },
+   "look": null
+  },
+  "SMK-HIGH": {
+   "identity": {
+    "firstName": "Gints",
+    "lastName": "Vītols",
+    "displayName": "Gints Vītols",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 2",
+    "description": "Mechanic Gints."
+   },
+   "look": null
+  },
+  "EUGENE": {
+   "identity": {
+    "firstName": "Evgen",
+    "lastName": "Petrov",
+    "nickname": "Eugene",
+    "displayName": "Evgen Petrov",
+    "jobTitle": "Bay 2 Interior Zone Leader",
+    "department": "Interior Team",
+    "description": "Interior zone leader – takes the seats out."
+   },
+   "look": null
+  },
+  "RAITIS": {
+   "identity": {
+    "firstName": "Raitis",
+    "lastName": "Lācis",
+    "displayName": "Raitis Lācis",
+    "jobTitle": "Interior Mechanic",
+    "department": "Interior Team",
+    "description": "Seats out, seats in."
+   },
+   "look": null
+  },
+  "WESS": {
+   "identity": {
+    "firstName": "Wess",
+    "lastName": "Dank",
+    "displayName": "Wess",
+    "jobTitle": "Fuel Systems Mechanic",
+    "department": "Bay 2",
+    "description": "The waste tank and fuel specialist.",
+    "location": "Bay 2 storage"
+   },
+   "look": null
+  },
+  "WINGDOCK-MECH": {
+   "identity": {
+    "firstName": "Miroslav",
+    "lastName": "Novák",
+    "displayName": "Miroslav Novák",
+    "jobTitle": "Wing-dock Mechanic",
+    "department": "Bay 1",
+    "description": "Sings on the wing dock."
+   },
+   "look": null
+  },
+  "FIRST-AID": {
+   "identity": {
+    "firstName": "Grace",
+    "lastName": "Hall",
+    "displayName": "Grace Hall",
+    "jobTitle": "First Aid Provider",
+    "department": "Security",
+    "description": "First on the scene when someone falls.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "FIRST-AID-2": {
+   "identity": {
+    "firstName": "Kevin",
+    "lastName": "Lloyd",
+    "displayName": "Kevin Lloyd",
+    "jobTitle": "First Aid Provider",
+    "department": "Security",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "MEK-FIRST-AID-1": {
+   "identity": {
+    "firstName": "Chloe",
+    "lastName": "Reed",
+    "displayName": "Chloe Reed",
+    "jobTitle": "First Aid Provider",
+    "department": "Security",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "MEK-FIRST-AID-2": {
+   "identity": {
+    "firstName": "Nick",
+    "lastName": "Rowe",
+    "displayName": "Nick Rowe",
+    "jobTitle": "First Aid Provider",
+    "department": "Security",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "MIKE": {
+   "identity": {
+    "firstName": "Mike",
+    "lastName": "Donovan",
+    "nickname": "IT Mike",
+    "displayName": "Mike",
+    "jobTitle": "IT Supervisor",
+    "department": "IT",
+    "description": "Have you tried turning it off and on again?",
+    "location": "IT Office"
+   },
+   "look": {
+    "skin": 15780000,
+    "shirt": 2962486,
+    "pants": 2831424,
+    "hair": "short",
+    "top": "tshirt",
+    "bottom": "trousers",
+    "brows": true,
+    "beard": "xlong",
+    "feet": "shoes",
+    "female": false,
+    "underwear": 2899536,
+    "print": 58879,
+    "hat": null,
+    "vest": null,
+    "hairColor": 7029795,
+    "beardColor": 11028508,
+    "beardLong": true,
+    "build": 1.2,
+    "faceWidth": 1.12,
+    "beanie": 1381653,
+    "eyes": "brown",
+    "body": {
+     "headBase": 0.9879,
+     "shoulders": 1.08,
+     "chest": 1.12,
+     "belly": 1.4,
+     "waist": 1.15,
+     "arms": 1.12,
+     "legs": 1.08,
+     "neck": 1.12
+    },
+    "workwear": false,
+    "beardLength": 1.1,
+    "beardThickness": 1.1,
+    "moustache": "large",
+    "sideburns": "long"
+   }
+  },
+  "HR-JOHNNY": {
+   "identity": {
+    "firstName": "Johnny",
+    "lastName": "Bradley",
+    "displayName": "Johnny",
+    "jobTitle": "HR Specialist",
+    "department": "HR",
+    "description": "HR, but with a beard.",
+    "location": "HR"
+   },
+   "look": {
+    "skin": 15780000,
+    "shirt": 1315860,
+    "pants": 2832981,
+    "hair": "long",
+    "top": "tshirt",
+    "bottom": "trousers",
+    "brows": true,
+    "beard": "xlong",
+    "feet": "shoes",
+    "female": false,
+    "underwear": 2899536,
+    "printArt": "rock",
+    "hat": null,
+    "vest": null,
+    "hairColor": 3351327,
+    "beardLong": true,
+    "beardColor": 11028508,
+    "build": 1.2,
+    "faceWidth": 1.1,
+    "scale": 1.04,
+    "eyes": "green",
+    "body": {
+     "headBase": 1.0187,
+     "shoulders": 1.08,
+     "chest": 1.12,
+     "belly": 1.4,
+     "waist": 1.15,
+     "arms": 1.12,
+     "legs": 1.08,
+     "neck": 1.12
+    },
+    "workwear": false,
+    "beardLength": 1.1,
+    "beardThickness": 1.1,
+    "moustache": "large",
+    "sideburns": "long"
+   }
+  },
+  "SENIOR-MECH": {
+   "identity": {
+    "firstName": "Valdis",
+    "lastName": "Zariņš",
+    "displayName": "Valdis Zariņš",
+    "jobTitle": "Senior Mechanic",
+    "department": "Bay 1",
+    "description": "Has seen every mistake twice.",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "BREAK-CARDS-1": {
+   "identity": {
+    "firstName": "Gus",
+    "lastName": "Ket",
+    "displayName": "Gus Ket",
+    "jobTitle": "GSE Mechanic",
+    "department": "GSE",
+    "description": "Card shark of the breakroom.",
+    "location": "Breakroom"
+   },
+   "look": null
+  },
+  "BREAK-CARDS-2": {
+   "identity": {
+    "firstName": "Ty",
+    "lastName": "Wrap",
+    "displayName": "Ty Wrap",
+    "jobTitle": "GSE Mechanic",
+    "department": "GSE",
+    "description": "Loses at cards on purpose.",
+    "location": "Breakroom"
+   },
+   "look": null
+  },
+  "BREAK-SLEEPER": {
+   "identity": {
+    "firstName": "Rusty",
+    "lastName": "Bolts",
+    "displayName": "Rusty Bolts",
+    "jobTitle": "Sheet Metal Mechanic",
+    "department": "Sheet Metal",
+    "description": "Asleep at the breakroom table again.",
+    "location": "Breakroom"
+   },
+   "look": null
+  },
+  "COMP-MECH": {
+   "identity": {
+    "firstName": "Kristjan",
+    "lastName": "Rebane",
+    "displayName": "Kristjan Rebane",
+    "jobTitle": "Composite Mechanic",
+    "department": "Composite",
+    "description": "Works with a respirator on.",
+    "location": "Composite workshop"
+   },
+   "look": null
+  },
+  "SMW-MECH-1": {
+   "identity": {
+    "firstName": "Andris",
+    "lastName": "Kalējs",
+    "displayName": "Andris Kalējs",
+    "jobTitle": "Sheet Metal Mechanic",
+    "department": "Sheet Metal",
+    "description": "SMW mechanic.",
+    "location": "SMW office"
+   },
+   "look": null
+  },
+  "SMW-MECH-2": {
+   "identity": {
+    "firstName": "Rolands",
+    "lastName": "Siliņš",
+    "displayName": "Rolands Siliņš",
+    "jobTitle": "Sheet Metal Mechanic",
+    "department": "Sheet Metal",
+    "description": "SMW mechanic.",
+    "location": "SMW office"
+   },
+   "look": null
+  },
+  "C41-1": {
+   "identity": {
+    "firstName": "Gary",
+    "lastName": "Fisher",
+    "displayName": "Gary Fisher",
+    "jobTitle": "Aircraft Mechanic",
+    "department": "Bay 1",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "C41-2": {
+   "identity": {
+    "firstName": "Ülle",
+    "lastName": "Kuusik",
+    "displayName": "Ülle Kuusik",
+    "jobTitle": "Avionics Technician",
+    "department": "Avionics",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "C41-3": {
+   "identity": {
+    "firstName": "Tim",
+    "lastName": "Shaw",
+    "displayName": "Tim Shaw",
+    "jobTitle": "Engine Mechanic",
+    "department": "Engine Team",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "C41-4": {
+   "identity": {
+    "firstName": "Merle",
+    "lastName": "Lõhmus",
+    "displayName": "Merle Lõhmus",
+    "jobTitle": "Material Planner",
+    "department": "Material Planners",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "C41-5": {
+   "identity": {
+    "firstName": "Jüri",
+    "lastName": "Saks",
+    "displayName": "Jüri Saks",
+    "jobTitle": "GSE Mechanic",
+    "department": "GSE",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "K41-COOK": {
+   "identity": {
+    "firstName": "Stu",
+    "lastName": "Pot",
+    "displayName": "Stu Pot",
+    "jobTitle": "Cook",
+    "department": "Canteen",
+    "description": "Runs the canteen kitchen.",
+    "location": "Canteen"
+   },
+   "look": null
+  },
+  "GUARD-ID": {
+   "identity": {
+    "firstName": "Justin",
+    "lastName": "Case",
+    "displayName": "Justin Case",
+    "jobTitle": "Security Guard (ID check)",
+    "department": "Security",
+    "description": "Checks passes at the security gate – just in case.",
+    "location": "Security checkpoint"
+   },
+   "look": null
+  },
+  "dock:TDW-A1": {
+   "identity": {
+    "firstName": "Ryan",
+    "lastName": "Webb",
+    "displayName": "Ryan Webb",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 1"
+   },
+   "look": null
+  },
+  "dock:TDW-A3": {
+   "identity": {
+    "firstName": "Sam",
+    "lastName": "Pull",
+    "displayName": "Sam Pull",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 1"
+   },
+   "look": null
+  },
+  "dock:TDW-C1": {
+   "identity": {
+    "firstName": "Ray",
+    "lastName": "Zorr",
+    "displayName": "Ray Zorr",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "dock:TDW-C2": {
+   "identity": {
+    "firstName": "Siim",
+    "lastName": "Oja",
+    "displayName": "Siim Oja",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "dock:TDW-C3": {
+   "identity": {
+    "firstName": "Doug",
+    "lastName": "Trench",
+    "displayName": "Doug Trench",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "dock:TDW-C3b": {
+   "identity": {
+    "firstName": "Leo",
+    "lastName": "Grant",
+    "displayName": "Leo Grant",
+    "jobTitle": "Tail-dock Mechanic",
+    "department": "Bay 2"
+   },
+   "look": null
+  },
+  "WAREHOUSE-COURIER": {
+   "identity": {
+    "firstName": "Miles",
+    "lastName": "Away",
+    "displayName": "Miles Away",
+    "jobTitle": "Parts Courier",
+    "department": "Warehouse",
+    "description": "Delivers parts on the cargo tricycle – always miles away.",
+    "location": "Warehouse"
+   },
+   "look": null
+  },
+  "KID-1": {
+   "identity": {
+    "firstName": "Lily",
+    "displayName": "Lily",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-2": {
+   "identity": {
+    "firstName": "Kaspars",
+    "displayName": "Kaspars",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-3": {
+   "identity": {
+    "firstName": "Oliver",
+    "displayName": "Oliver",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-4": {
+   "identity": {
+    "firstName": "Elsa",
+    "displayName": "Elsa",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-5": {
+   "identity": {
+    "firstName": "Harry",
+    "displayName": "Harry",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-6": {
+   "identity": {
+    "firstName": "Grete",
+    "displayName": "Grete",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-7": {
+   "identity": {
+    "firstName": "Rasmus",
+    "displayName": "Rasmus",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "KID-8": {
+   "identity": {
+    "firstName": "Mia",
+    "displayName": "Mia",
+    "jobTitle": "School Visitor",
+    "department": "Other NPCs",
+    "location": "Sheetmetal workshop"
+   },
+   "look": null
+  },
+  "FIREFIGHTER-1": {
+   "identity": {
+    "firstName": "Mart",
+    "lastName": "Saar",
+    "displayName": "Mart Saar",
+    "jobTitle": "Airport Firefighter",
+    "department": "Other NPCs",
+    "description": "Airport fire service."
+   },
+   "look": null
+  },
+  "FIREFIGHTER-2": {
+   "identity": {
+    "firstName": "Will",
+    "lastName": "Power",
+    "displayName": "Will Power",
+    "jobTitle": "Airport Firefighter",
+    "department": "Other NPCs",
+    "description": "Airport fire service."
+   },
+   "look": null
+  },
+  "O13-LEAD": {
+   "identity": {
+    "firstName": "Paige",
+    "lastName": "Turner",
+    "displayName": "Paige Turner",
+    "jobTitle": "Office 13 Coordinator",
+    "department": "Other NPCs",
+    "description": "Shows visitors around Office 13."
+   },
+   "look": null
+  },
+  "O13-SCI-1": {
+   "identity": {
+    "firstName": "Albert",
+    "lastName": "Fenwick",
+    "displayName": "Albert Fenwick",
+    "jobTitle": "Scientist",
+    "department": "Other NPCs",
+    "description": "Office 13 laboratory."
+   },
+   "look": null
+  },
+  "O13-SCI-2": {
+   "identity": {
+    "firstName": "Ada",
+    "lastName": "Okafor",
+    "displayName": "Ada Okafor",
+    "jobTitle": "Scientist",
+    "department": "Other NPCs",
+    "description": "Office 13 laboratory."
+   },
+   "look": null
+  }
+ }
+}
