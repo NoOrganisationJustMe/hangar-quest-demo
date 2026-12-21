@@ -1,8 +1,8 @@
 {
  "format": "magic-mro-npc-config",
  "schema": 1,
- "version": 1,
- "updated": "2026-12-16T12:17:40.979Z",
+ "version": 4,
+ "updated": "2026-12-21T20:00:43.213Z",
  "npcs": {
   "seat:DK-14-1": {
    "identity": {
@@ -315,7 +315,7 @@
     "jobTitle": "Line Maintenance Shift Leader",
     "department": "Bay 2",
     "description": "Leads the line maintenance shift.",
-    "location": "Bay 2 storage"
+    "location": "Bay 1 storage"
    },
    "look": null
   },
@@ -507,7 +507,40 @@
     "description": "Front desk – greets visitors in the lounge.",
     "location": "Lounge"
    },
-   "look": null
+   "look": {
+    "skin": 14726287,
+    "shirt": 14674421,
+    "pants": 2896960,
+    "hair": "ponytail",
+    "top": "cardigan",
+    "bottom": "trousers",
+    "brows": true,
+    "beard": "none",
+    "feet": "shoes",
+    "female": true,
+    "underwear": 2899536,
+    "hat": null,
+    "vest": null,
+    "hairColor": 13214299,
+    "badge": true,
+    "build": 1.16,
+    "eyes": "blue",
+    "body": {
+     "shoulders": 1.08,
+     "chest": 1.12,
+     "belly": 1.3,
+     "waist": 1.16,
+     "arms": 1.12,
+     "legs": 1.1,
+     "neck": 1.12,
+     "headBase": 0.9968
+    },
+    "workwear": false,
+    "scale": 1,
+    "glasses": 9071931,
+    "glassesType": "reading",
+    "jacket": 8072383
+   }
   },
   "GUARD-XRAY": {
    "identity": {
@@ -1574,39 +1607,46 @@
     "skin": 15780000,
     "shirt": 1315860,
     "pants": 2832981,
-    "hair": "long",
+    "hair": "bald",
     "top": "tshirt",
     "bottom": "trousers",
-    "brows": true,
-    "beard": "xlong",
+    "brows": "thin",
+    "beard": "full",
     "feet": "shoes",
     "female": false,
     "underwear": 2899536,
     "printArt": "rock",
     "hat": null,
     "vest": null,
-    "hairColor": 3351327,
-    "beardLong": true,
-    "beardColor": 11028508,
-    "build": 1.2,
+    "hairColor": 11883039,
+    "beardColor": 16741698,
+    "build": 1.12,
     "faceWidth": 1.1,
-    "scale": 1.04,
-    "eyes": "green",
+    "scale": 1.005,
+    "eyes": "blue",
     "body": {
      "headBase": 1.0187,
-     "shoulders": 1.08,
-     "chest": 1.12,
-     "belly": 1.4,
-     "waist": 1.15,
-     "arms": 1.12,
-     "legs": 1.08,
-     "neck": 1.12
+     "shoulders": 1.17,
+     "chest": 0.94,
+     "belly": 1.35,
+     "waist": 1.02,
+     "arms": 1,
+     "legs": 1.03,
+     "neck": 1.06,
+     "head": 1.035
     },
     "workwear": false,
-    "beardLength": 1.1,
-    "beardThickness": 1.1,
-    "moustache": "large",
-    "sideburns": "long"
+    "beardLength": 1.55,
+    "beardThickness": 1,
+    "face": {
+     "noseWidth": 0.8,
+     "nose": 0.05,
+     "length": 1,
+     "chin": 1,
+     "cheeks": 0.3,
+     "jaw": 0.45
+    },
+    "age": 37
    }
   },
   "SENIOR-MECH": {
@@ -1976,6 +2016,61 @@
     "jobTitle": "Scientist",
     "department": "Other NPCs",
     "description": "Office 13 laboratory."
+   },
+   "look": null
+  },
+  "BAY1-WING-ZL": {
+   "identity": {
+    "firstName": "Markus",
+    "lastName": "Saar",
+    "displayName": "Markus Saar",
+    "jobTitle": "Wing Team Zone Leader",
+    "department": "Bay 1",
+    "location": "Bay 1"
+   },
+   "look": null
+  },
+  "BAY1-WING-HELPER-1": {
+   "identity": {
+    "firstName": "Liam",
+    "lastName": "Cole",
+    "displayName": "Liam Cole",
+    "jobTitle": "Wing Team Mechanic",
+    "department": "Bay 1",
+    "location": "Bay 1"
+   },
+   "look": null
+  },
+  "BAY1-WING-HELPER-2": {
+   "identity": {
+    "firstName": "Rene",
+    "lastName": "Tamm",
+    "displayName": "Rene Tamm",
+    "jobTitle": "Wing Team Mechanic",
+    "department": "Bay 1",
+    "location": "Bay 1"
+   },
+   "look": null
+  },
+  "BAY1-ENGINE-ZL": {
+   "identity": {
+    "firstName": "Erik",
+    "lastName": "Lind",
+    "displayName": "Erik Lind",
+    "jobTitle": "Engine Team Zone Leader",
+    "department": "Bay 1",
+    "location": "Bay 1"
+   },
+   "look": null
+  },
+  "BAY1-ENGINE-HELPER": {
+   "identity": {
+    "firstName": "Karl",
+    "lastName": "Tamm",
+    "displayName": "Karl Tamm",
+    "jobTitle": "Engine Mechanic",
+    "department": "Bay 1",
+    "location": "Bay 1"
    },
    "look": null
   }
