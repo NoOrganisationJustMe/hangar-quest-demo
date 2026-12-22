@@ -86,6 +86,7 @@
     /* izlaidums: kanālu slīdņi aizņem visu iestatījumu režģa rindu; izvēlnes elementi nesaspiežas (citādi teksti pārklājas zemā ekrānā) */
     #smAudioChannels { grid-column: 1 / -1; display: grid; gap: 6px; }
     #startMenu .sm-panel > * { flex-shrink: 0; }
+    .graphics-detail label { display: grid; grid-template-columns: minmax(0, 1fr) minmax(85px, 42%); align-items: center; gap: 8px; margin: 5px 0; }
     #devRenderStats { display: block; font-variant-numeric: tabular-nums; white-space: pre-wrap; }
     #dims { position: fixed; inset: 0; pointer-events: none; z-index: 4; }
     body.topview #quest, body.topview #help, body.topview #status, body.topview #prompt, body.topview #holdbar, body.topview #mapbox, body.topview #flash { display: none !important; }
@@ -214,6 +215,7 @@
     .chapterCard.hidden { display: none; }
     .chapterCard.out { opacity: 0; }
     .chapterCard .cc-num { font: 600 clamp(14px, 2.2vw, 22px) system-ui, sans-serif; letter-spacing: 0.32em; text-transform: uppercase; color: #f5c518; }
+    .chapterCard .cc-tagline { margin: 0.9em auto 0; width: min(85%, 720px); font: 500 clamp(15px, 2.5vw, 26px) system-ui, sans-serif; }
     .chapterCard .cc-title { margin-top: 0.35em; font: italic 700 clamp(26px, 5vw, 56px) Georgia, "Times New Roman", serif; }
     @keyframes ccIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
     #quest .chapter { font-size: 0.82em; color: #f5c518; letter-spacing: 0.04em; margin-bottom: 2px; }
@@ -363,8 +365,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-BWQZtcZj.js"></script>
-  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/i18n-Cv2Vm4VH.js">
+  <script type="module" crossorigin src="/hangar-quest-demo/assets/index-Ck4J1LMq.js"></script>
+  <link rel="modulepreload" crossorigin href="/hangar-quest-demo/assets/i18n-8G-3-uBI.js">
 </head>
 <body>
   <!-- v28: ielādes ekrāns (progress – src/boot/boot.js, runtime.js) -->
@@ -450,6 +452,7 @@
     <label for="gfxSelect" class="row" data-i18n="ui.settings.graphics"></label>
     <select id="gfxSelect"><option value="auto" data-i18n="ui.settings.graphics.auto"></option><option value="low" data-i18n="ui.settings.graphics.low"></option><option value="medium" data-i18n="ui.settings.graphics.medium"></option><option value="high" data-i18n="ui.settings.graphics.high"></option><option value="ultra" data-i18n="ui.settings.graphics.ultra"></option></select>
     <p class="note" data-i18n="ui.settings.graphics.hint"></p>
+    <details class="graphics-detail"><summary data-i18n="ui.graphics.advanced"></summary><div id="graphicsOptions"></div><p class="note" data-i18n="ui.graphics.restart"></p></details>
     <label for="namesSelect" class="row" data-i18n="ui.settings.names"></label>
     <select id="namesSelect"><option value="off" data-i18n="ui.settings.names.off"></option><option value="near" data-i18n="ui.settings.names.near"></option><option value="look" data-i18n="ui.settings.names.look"></option><option value="always" data-i18n="ui.settings.names.always"></option></select>
     <label class="row"><input id="statsSelect" type="checkbox" /> <span data-i18n="ui.settings.shareStats"></span></label>
