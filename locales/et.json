@@ -1035,7 +1035,7 @@
   "dlg.crane.swear4": "@#$%! Mitte kere, mitte kere…",
   "dlg.crane.offer1": "Sina. Kas sul on kindel käsi? Mul on paremal kolm koormat ja pult, mis mind vihkab.",
   "dlg.crane.again": "Tagasi uueks katseks? Kell tiksub mu õudusunenägudes siiani.",
-  "dlg.crane.offer2": "Kraana kella vastu: kast, MEK-paak, klapp – üle lennuki vasakul märgitud aladele. Lennukit ära puuduta.",
+  "dlg.crane.offer2": "Kraana kella vastu: kast, MEK-paak, eleron – üle lennuki vasakul märgitud aladele. Eleron läheb mõlemale A-tugijalale. Lennukit ära puuduta.",
   "dlg.crane.q.yes": "Anna pult siia",
   "dlg.crane.a.yes": "Õrnalt. Sujuvalt alusta, sujuvalt peata. Shift on uhkeldamiseks.",
   "dlg.crane.q.no": "Mitte praegu",
@@ -1046,7 +1046,7 @@
   "challenge.crane.title": "Kraana kella vastu",
   "challenge.crane.load.crate": "kast lahtiste karpidega",
   "challenge.crane.load.liquid": "MEK-paak",
-  "challenge.crane.load.flap": "eemaldatud klapp",
+  "challenge.crane.load.aileron": "eemaldatud eleron",
   "challenge.crane.msg.start": "Pult käes. Kolm lasti süttivad – igaühel on teisel pool nummerdatud tsoon. Loendus…",
   "challenge.crane.msg.go": "MINE!",
   "challenge.crane.msg.quit": "Katse katkestatud. Koormad tagasi algusesse.",
@@ -2521,5 +2521,11 @@
   "quest.chapter2-finale.qaSign.text": "Räägi kvaliteediosakonnaga uuest vastutusest",
   "quest.chapter2-finale.qaSign.prompt": "Räägi kvaliteediosakonnaga uuest vastutusest",
   "finale.licenceReceived": "Litsents ja tempel saadud",
-  "tow.dlg.connected": "Ninatelik ühendatud. Tiivavaatlejad on paigas."
+  "tow.dlg.connected": "Ninatelik ühendatud. Tiivavaatlejad on paigas.",
+  "interact.tailPlatform.extend": "E – lükka tööplatvorm lennukini",
+  "interact.tailPlatform.retract": "E – tõmba tööplatvorm sisse",
+  "interact.tailPlatform.moving": "Platvorm liigub…",
+  "msg.tailPlatform.occupied": "Vabasta enne platvorm – seal on keegi või midagi.",
+  "msg.tailPlatform.tow": "Sabaplatvormid on pukseerimiseks sisse tõmmatud.",
+  "interact.crane.alignStands": "Joonda see mõlema A-tugijala kohale ja lase lõpuni alla (↓) – siis E"
 }

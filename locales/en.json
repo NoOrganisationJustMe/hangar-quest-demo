@@ -1035,7 +1035,7 @@
   "dlg.crane.swear4": "@#$%! Not the fuselage, not the fuselage…",
   "dlg.crane.offer1": "You. You've got steady hands? I've got three loads on the right side and a remote that hates me.",
   "dlg.crane.again": "Back for another go? The clock's still running in my nightmares.",
-  "dlg.crane.offer2": "Crane Against the Clock: crate, MEK tank, flap – over the aircraft, into the marked zones on the left. Don't touch the plane.",
+  "dlg.crane.offer2": "Crane Against the Clock: crate, MEK tank, aileron – over the aircraft to the marked zones on the left. The aileron goes on both A-frame stands. Don't touch the plane.",
   "dlg.crane.q.yes": "Hand me the remote",
   "dlg.crane.a.yes": "Gently. Smooth starts, smooth stops. Shift is for showing off.",
   "dlg.crane.q.no": "Not now",
@@ -1046,7 +1046,7 @@
   "challenge.crane.title": "Crane Against the Clock",
   "challenge.crane.load.crate": "crate with loose boxes",
   "challenge.crane.load.liquid": "MEK tank",
-  "challenge.crane.load.flap": "removed flap",
+  "challenge.crane.load.aileron": "removed aileron",
   "challenge.crane.msg.start": "Remote in hand. The three loads light up – each has a numbered zone on the other side. Countdown…",
   "challenge.crane.msg.go": "GO!",
   "challenge.crane.msg.quit": "Trial cancelled. Loads back at the start.",
@@ -2521,5 +2521,11 @@
   "quest.chapter2-finale.qaSign.text": "Speak to Quality about your new responsibility",
   "quest.chapter2-finale.qaSign.prompt": "Speak to Quality about your new responsibility",
   "finale.licenceReceived": "Licence and stamp received",
-  "tow.dlg.connected": "Nose gear connected. Wing walkers in position."
+  "tow.dlg.connected": "Nose gear connected. Wing walkers in position.",
+  "interact.tailPlatform.extend": "E – extend the work platform to the aircraft",
+  "interact.tailPlatform.retract": "E – retract the work platform",
+  "interact.tailPlatform.moving": "Platform moving…",
+  "msg.tailPlatform.occupied": "Clear the platform first – someone or something is on it.",
+  "msg.tailPlatform.tow": "Tail platforms retracted for towing.",
+  "interact.crane.alignStands": "Centre it over both A-frame stands and lower it fully (↓) – then E"
 }

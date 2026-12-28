@@ -1035,7 +1035,7 @@
   "dlg.crane.swear4": "@#$%! Ne fizelāžu, ne fizelāžu…",
   "dlg.crane.offer1": "Tu. Tev ir mierīgas rokas? Man labajā pusē trīs kravas un pults, kas mani ienīst.",
   "dlg.crane.again": "Atpakaļ vēlreiz? Pulkstenis manos murgos joprojām tikšķ.",
-  "dlg.crane.offer2": "Celtnis pret pulksteni: kaste, MEK tvertne, flaps – pāri lidmašīnai uz iezīmētajām zonām kreisajā pusē. Lidmašīnai nepieskaries.",
+  "dlg.crane.offer2": "Celtnis pret pulksteni: kaste, MEK tvertne, eilerons – pāri lidmašīnai uz iezīmētajām zonām kreisajā pusē. Eileronu liek uz abiem A veida balstiem. Lidmašīnai nepieskaries.",
   "dlg.crane.q.yes": "Dod šurp pulti",
   "dlg.crane.a.yes": "Maigi. Lēni sākt, lēni apstāties. Shift – tas ir lielīties.",
   "dlg.crane.q.no": "Ne tagad",
@@ -1046,7 +1046,7 @@
   "challenge.crane.title": "Celtnis pret pulksteni",
   "challenge.crane.load.crate": "kaste ar vaļīgām kastītēm",
   "challenge.crane.load.liquid": "MEK tvertne",
-  "challenge.crane.load.flap": "noņemtais flaps",
+  "challenge.crane.load.aileron": "noņemtais eilerons",
   "challenge.crane.msg.start": "Pults rokā. Trīs kravas izgaismojas – katrai ir numurēta zona otrā pusē. Atskaite…",
   "challenge.crane.msg.go": "AIDĀ!",
   "challenge.crane.msg.quit": "Izaicinājums pārtraukts. Kravas atpakaļ sākumā.",
@@ -2521,5 +2521,11 @@
   "quest.chapter2-finale.qaSign.text": "Runā ar kvalitātes pārstāvi par jauno atbildību",
   "quest.chapter2-finale.qaSign.prompt": "Runā ar kvalitātes pārstāvi par jauno atbildību",
   "finale.licenceReceived": "Licence un zīmogs saņemti",
-  "tow.dlg.connected": "Deguna šasija savienota. Spārnu uzraugi vietās."
+  "tow.dlg.connected": "Deguna šasija savienota. Spārnu uzraugi vietās.",
+  "interact.tailPlatform.extend": "E – izbīdīt darba platformu līdz lidmašīnai",
+  "interact.tailPlatform.retract": "E – ievilkt darba platformu",
+  "interact.tailPlatform.moving": "Platforma kustas…",
+  "msg.tailPlatform.occupied": "Vispirms atbrīvo platformu – uz tās kāds vai kaut kas ir.",
+  "msg.tailPlatform.tow": "Astes platformas ievilktas pirms vilkšanas.",
+  "interact.crane.alignStands": "Centrē virs abiem A veida balstiem un nolaid līdz galam (↓) – tad E"
 }
